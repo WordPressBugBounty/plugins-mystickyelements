@@ -1,0 +1,722 @@
+<?php
+/**
+ * Review Class
+ *
+ * @author  : Premio <contact@premio.io>
+ * @license : GPL2
+ * @package MyStickyElements
+ */
+
+if ( false === defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * Manage review prompts and feedback.
+ */
+class Sticky_Elements_Review_Box {
+
+	/**
+	 * The Name of this plugin.
+	 *
+	 * @var    string    $plugin_name    The Name of this plugin.
+	 * @since  1.0.0
+	 * @access public
+	 */
+	public $plugin_name = 'My Sticky Elements';
+
+	/**
+	 * The Slug of this plugin.
+	 *
+	 * @var    string    $plugin_slug    The Slug of this plugin.
+	 * @since  1.0.0
+	 * @access public
+	 */
+	public $plugin_slug = 'mystickyelements';
+
+	/**
+	 * The Plugin review status.
+	 *
+	 * @var    string    $review_status    The Slug of this plugin.
+	 * @since  1.0.0
+	 * @access public
+	 */
+	public $review_status = true;
+
+	/**
+	 * The plugin slug for WordPress
+	 *
+	 * @var    string    $wp_plugin_slug    The Slug of this plugin.
+	 * @since  1.0.0
+	 * @access public
+	 */
+	public $wp_plugin_slug = 'mystickyelements';
+
+	/**
+	 * Define the core functionality of the plugin.
+	 *
+	 * Set the plugin name and the plugin version that can be used throughout the plugin.
+	 * Load the dependencies, define the locale, and set the hooks for the admin area and
+	 * the public-facing side of the site.
+	 *
+	 * @since 1.0.0
+	 */
+	public function __construct() {
+		$is_hidden = get_option( $this->plugin_slug . '_hide_review_box' );
+		if ( false !== $is_hidden ) {
+			$this->review_status = false;
+		}
+
+		$current_count = get_option( $this->plugin_slug . '_show_review_box_after' );
+		if ( false === $current_count ) {
+			$date = gmdate( 'Y-m-d', strtotime( '+14 days' ) );
+			add_option( $this->plugin_slug . '_show_review_box_after', $date );
+			$this->review_status = false;
+		}
+
+		$date_to_show = get_option( $this->plugin_slug . '_show_review_box_after' );
+		if ( false !== $date_to_show ) {
+			$current_date = gmdate( 'Y-m-d' );
+			if ( $current_date < $date_to_show ) {
+				$this->review_status = false;
+			}
+		}
+
+		if ( $this->review_status ) {
+			add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
+			add_action( 'admin_notices', array( $this, 'admin_notices' ) );
+		}
+		add_action( 'wp_ajax_' . $this->plugin_slug . '_review_box', array( $this, 'form_review_box' ) );
+		add_action( 'wp_ajax_' . $this->plugin_slug . '_review_box_message', array( $this, 'form_review_box_message' ) );
+	}//end __construct()
+
+	/**
+	 * Load review prompt assets.
+	 */
+	public function enqueue_scripts() {
+		if ( current_user_can( 'manage_options' ) ) {
+			wp_enqueue_style( $this->plugin_slug . '-star-rating-svg', plugins_url( 'dist/css/star-rating-svg.css', __FILE__ ), array(), MY_STICKY_ELEMENT_VERSION );
+			wp_enqueue_script( $this->plugin_slug . '-star-rating-svg', plugins_url( 'dist/js/star-rating-svg.js', __FILE__ ), array( 'jquery' ), MY_STICKY_ELEMENT_VERSION, true );
+			wp_localize_script(
+				$this->plugin_slug . '-star-rating-svg',
+				'pr_rating_settings',
+				array( 'has_settings' => 1 )
+			);
+		}
+	}
+
+
+
+	/**
+	 * Updates settings for Review Box Message
+	 *
+	 * @since  1.0.0
+	 * @access public
+	 * @return void
+	 */
+	public function form_review_box_message() {
+		if ( current_user_can( 'manage_options' ) ) {
+			$nonce = filter_input( INPUT_POST, 'nonce' );
+
+			if ( ! empty( $nonce ) && wp_verify_nonce( $nonce, $this->plugin_slug . '_review_box_message' ) ) {
+				add_option( $this->plugin_slug . '_hide_review_box', '1' );
+				$rating  = filter_input( INPUT_POST, 'rating' );
+				$message = filter_input( INPUT_POST, 'message' );
+
+				global $current_user;
+				$feedback_message = array();
+
+				$domain    = site_url();
+				$user_name = $current_user->first_name . ' ' . $current_user->last_name;
+				$email     = $current_user->user_email;
+
+				$feedback_fields          = array();
+				$feedback_fields['key']   = 'email';
+				$feedback_fields['value'] = $email;
+				$feedback_message[]       = $feedback_fields;
+
+				$feedback_fields          = array();
+				$feedback_fields['key']   = 'stars';
+				$feedback_fields['value'] = $rating;
+				$feedback_message[]       = $feedback_fields;
+
+				$feedback_fields          = array();
+				$feedback_fields['key']   = 'message';
+				$feedback_fields['value'] = $message;
+				$feedback_message[]       = $feedback_fields;
+
+				$api_params = array(
+					'title'   => 'Review for ' . $this->plugin_name . ' WordPress',
+					'domain'  => $domain,
+					'email'   => 'contact@premio.io',
+					'url'     => site_url(),
+					'name'    => $user_name,
+					'message' => $feedback_message,
+					'plugin'  => $this->plugin_name,
+					'type'    => 'Review',
+				);
+
+				// Sending message to Crisp API.
+				wp_safe_remote_post(
+					'https://premioapps.com/premio/send-feedback-api.php',
+					array(
+						'body'      => $api_params,
+						'timeout'   => 15,
+						'sslverify' => true,
+					)
+				);
+			}
+			die;
+		}
+	}//end form_review_box_message()
+
+	/**
+	 * Updates settings for Review Box
+	 *
+	 * @since  1.0.0
+	 * @access public
+	 * @return void
+	 */
+	public function form_review_box() {
+		if ( current_user_can( 'manage_options' ) ) {
+			$nonce = filter_input( INPUT_POST, 'nonce' );
+			$days  = filter_input( INPUT_POST, 'days' );
+			if ( ! empty( $nonce ) && wp_verify_nonce( $nonce, $this->plugin_slug . '_review_box' ) ) {
+				if ( '-1' === (string) $days ) {
+					add_option( $this->plugin_slug . '_hide_review_box', '1' );
+				} else {
+					$date = gmdate( 'Y-m-d', strtotime( '+' . $days . ' days' ) );
+					update_option( $this->plugin_slug . '_show_review_box_after', $date );
+				}
+			}
+			die;
+		}
+	}//end form_review_box()
+
+
+	/**
+	 * Show Review HTML
+	 *
+	 * @since  1.0.0
+	 * @access public
+	 * @return html
+	 */
+	public function admin_notices() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+		?>
+
+		<!-- premio default review box -->
+		<div class="notice notice-info premio-notice <?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box">
+
+			<!-- premio review box default -->
+			<style id="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default-stylesheet">
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box {
+					position: relative;
+					border-left-color: #B78DEB;
+					padding: 18px 25px 18px 15px !important;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__title {
+					color: #000000;
+					font-size: 18px;
+					line-height: 27px;
+					font-weight: 600;
+					font-family: 'Arial';
+					margin: 0;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__title span{
+					color: #B78DEB;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default p {
+					color: #595959;
+					line-height: 21px;
+					vertical-align: middle;
+					padding: 0 10px 7px 0;
+					font-size: 14px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-default__dismiss-btn {
+					position: absolute;
+					right: 5px;
+					top: 5px;
+					opacity: .6;
+					border: 0;
+					padding: 0;
+					background-color: transparent;
+					cursor: pointer;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-default__dismiss-btn:hover {
+					opacity: 1;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__co-founder {
+					display: inline-flex;
+					align-items: center;
+					gap: 15px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__co-founder-img {
+					width: 30px;
+					height: 30px;
+					display: inline-block;
+					vertical-align: middle;
+					border-radius: 15px;
+				}
+			</style>
+
+			<!-- premio review box thank you -->
+			<style id="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you-stylesheet">
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you {
+					display: none;
+				}
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you .thanks-wrap {
+					display: inline-flex;
+					gap: 12px;
+					align-items: center;
+					flex-wrap: wrap;
+				}
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__dismiss-btn {
+					position: absolute;
+					top: 5px;
+					right: 5px;
+					opacity: .6;
+					border: 0;
+					padding: 0;
+					background-color: transparent;
+					cursor: pointer;
+				}
+
+				<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__dismiss-btn:hover {
+					opacity: 1;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__image {
+					width: 100%;
+					height: auto;
+					max-width: 200px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__message .title {
+					font-weight: bold;
+					font-size: 18px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__message .desc {
+					padding: 8px 0;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__message .footer {
+					font-weight: bold;
+				}
+
+			</style>
+
+			<!-- review box popup stylesheet-->
+			<style id="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup-stylesheet">
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup {
+					position: fixed;
+					width: 100%;
+					height: 100%;
+					z-index: 10001;
+					background: rgba(0, 0, 0, 0.65);
+					top: 0;
+					left: 0;
+					display: none;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__dismiss-btn {
+					position: absolute;
+					right: 5px;
+					top: 5px;
+					opacity: .6;
+					border: 0;
+					padding: 0;
+					background-color: transparent;
+					cursor: pointer;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__dismiss-btn:hover {
+					opacity: 1;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__content {
+					background: #ffffff;
+					padding: 20px;
+					position: absolute;
+					max-width: 450px;
+					width: 100%;
+					margin: 0 auto;
+					top: 45%;
+					left: 0;
+					right: 0;
+					-webkit-border-radius: 5px;
+					-moz-border-radius: 5px;
+					border-radius: 5px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__title {
+					padding: 0 0 10px 0;
+					font-weight: bold;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__options a {
+					display: block;
+					margin: 10px 0 5px 0;
+					color: #333;
+					text-decoration: none;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__options .dismiss {
+					color: #999;
+				}
+			</style>
+
+			<!-- feedback popup stylesheet-->
+			<style id="<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup-stylesheet">
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup {
+					position: fixed;
+					width: 100%;
+					height: 100%;
+					z-index: 10001;
+					background: rgba(0, 0, 0, 0.65);
+					top: 0;
+					left: 0;
+					display: none;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__dismiss-btn {
+					position: absolute;
+					right: 5px;
+					top: 5px;
+					opacity: .6;
+					border: 0;
+					padding: 0;
+					background-color: transparent;
+					cursor: pointer;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__dismiss-btn:hover {
+					opacity: 1;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__content {
+					background: #ffffff;
+					padding: 20px;
+					position: absolute;
+					max-width: 450px;
+					width: 100%;
+					margin: 0 auto;
+					top: 50%;
+					transform: translateY(-50%);
+					left: 0;
+					right: 0;
+					-webkit-border-radius: 5px;
+					-moz-border-radius: 5px;
+					border-radius: 5px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__form {
+					display: flex;
+					flex-direction: column;
+					gap: 10px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__form textarea {
+					padding: 10px;
+					margin-top: 15px;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__form button {
+					border: none;
+					padding: 10px 0;
+					width: 100%;
+					background: #ff6624;
+					color: #fff;
+					border-radius: 4px;
+					cursor: pointer;
+					display: inline-block;
+				}
+
+				.<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__options .dismiss {
+					color: #999;
+				}
+				.please-rate-us {
+					padding: 10px 0 0;
+				}
+				.please-rate-us .rate-us-title {
+					vertical-align: middle;
+				}
+				.please-rate-us .<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__rating {
+					vertical-align: middle;
+				}
+			</style>
+
+			<!-- default layout -->
+			<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default">
+				<h2 class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__title">
+					<?php esc_html_e( 'Your', 'mystickyelements' ); ?> <span><?php esc_html_e( 'feedback', 'mystickyelements' ); ?></span> <?php esc_html_e( 'matters, please leave a review', 'mystickyelements' ); ?> 🙏
+				</h2>
+
+				<button class="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-default__dismiss-btn">
+					<span class="dashicons dashicons-no-alt"></span>
+				</button>
+
+				<p><?php printf( esc_html__( "Hi there, it seems like %1\$s is bringing you some value, and that's pretty awesome! Can you please show us some love and rate %2\$s on WordPress? It'll only take 2 minutes of your time, and will really help us spread the word", 'mystickyelements' ), '<b>' . esc_attr( $this->plugin_name ) . '</b>', esc_html( $this->plugin_name ) ); ?></p>
+
+				<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__co-founder">
+					<span>
+						<b><?php esc_html_e( 'Gal Dubinski', 'mystickyelements' ); ?></b>,
+						<?php esc_html_e( 'Co-founder', 'mystickyelements' ); ?>
+					</span>
+					<img class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__co-founder-img" width="30" height="30" src="<?php echo esc_url( MYSTICKYELEMENTS_URL . 'images/premio-owner.png' ); ?>" />
+				</div>
+
+				<div class="please-rate-us">
+					<div class="rate-us-title"><?php esc_html_e( 'Please rate us:', 'mystickyelements' ); ?></div>
+					<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__default__rating"></div>
+				</div>
+			</div> <!--end .premio-review-box__default-->
+
+			<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you">
+				<div class="thanks-wrap">
+					<button class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__dismiss-btn">
+						<span class="dashicons dashicons-no-alt"></span>
+					</button>
+
+					<img class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__image" width="200" src="<?php echo esc_url( MYSTICKYELEMENTS_URL . 'images/thanks.gif' ); ?>" />
+
+					<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-premio-review-box__thank-you__message">
+						<div class="title"><?php esc_html_e( 'You are awesome ', 'mystickyelements' ); ?> &#128591;</div>
+						<div class="desc"><?php esc_html_e( 'Thanks for your support, we really appreciate it!', 'mystickyelements' ); ?></div>
+						<div class="footer"><?php esc_html_e( 'Premio team ', 'mystickyelements' ); ?></div>
+					</div>
+				</div>
+			</div> <!--end .premio-review-box__thank-you-->
+
+			<!-- review popup -->
+			<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup">
+				<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__content">
+					<button class="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__dismiss-btn">
+						<span class="dashicons dashicons-no-alt"></span>
+					</button>
+					<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__title">
+						<?php esc_html_e( 'Would you like us to remind you about this later?', 'mystickyelements' ); ?>
+					</div>
+
+					<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-review-box-popup__options">
+						<a href="#" data-days="3"><?php esc_html_e( 'Remind me in 3 days ', 'mystickyelements' ); ?></a>
+						<a href="#" data-days="10"><?php esc_html_e( 'Remind me in 10 days ', 'mystickyelements' ); ?></a>
+						<a href="#" data-days="-1" class="dismiss"><?php esc_html_e( "Don't remind me about this ", 'mystickyelements' ); ?></a>
+					</div>
+				</div>
+			</div> <!--end .review-box-popup-->
+
+			<!-- feedback popup -->
+			<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup">
+				<div class="<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__content">
+					<button class="<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__dismiss-btn">
+						<span class="dashicons dashicons-no-alt"></span>
+					</button>
+					<form class="<?php echo esc_attr( $this->plugin_slug ); ?>-feedback-popup__form">
+						<textarea name="message" id="message" cols="30" rows="5" placeholder="What's your feedback?"></textarea>
+						<button id="submit-btn" type="submit"><?php esc_html_e( 'Submit', 'mystickyelements' ); ?></button>
+					</form>
+				</div>
+			</div> <!--end .feedback-popup-->
+
+		</div> <!--end .premio-notice-->
+
+		<script>
+			(function($) {
+				function StickyElementsFreeReview() {
+					this.prefix     = "<?php echo esc_attr( $this->plugin_slug ); ?>";
+					this.reviewLink = "https://wordpress.org/support/plugin/<?php echo esc_attr( $this->wp_plugin_slug ); ?>/reviews/?filter=5";
+					this.rating     = 5;
+
+					this.renderRating();
+					this.bindEvents();
+				}
+
+				StickyElementsFreeReview.prototype.getSelectors = function() {
+					return {
+						body: 'body',
+						rating: `.${this.prefix}-premio-review-box__default__rating`,
+						reviewBox: `.${this.prefix}-premio-review-box`,
+						feedbackForm: `.${this.prefix}-feedback-popup__form`,
+						reminderPopup: `.${this.prefix}-review-box-popup`,
+						feedbackPopup: `.${this.prefix}-feedback-popup`,
+						reviewBoxDefault: `.${this.prefix}-premio-review-box__default`,
+						reviewBoxThankYou: `.${this.prefix}-premio-review-box__thank-you`,
+						defaultDismissBtn: `.${this.prefix}-review-box-default__dismiss-btn`,
+						thankYouDismissBtn: `.${this.prefix}-premio-review-box__thank-you__dismiss-btn`,
+						feedbackDismissBtn: `.${this.prefix}-feedback-popup__dismiss-btn`,
+						reminderPopupOptions: `.${this.prefix}-review-box-popup__options a`,
+						reminderPopupDismissBtn: `.${this.prefix}-review-box-popup__dismiss-btn`,
+					}
+				}
+
+				StickyElementsFreeReview.prototype.getElements = function() {
+					const selectors = this.getSelectors();
+					return {
+						$body: $(selectors.body),
+						$rating: $(selectors.rating),
+						$reviewBox: $(selectors.reviewBox),
+						$feedbackForm: $(selectors.feedbackForm),
+						$reminderPopup: $(selectors.reminderPopup),
+						$feedbackPopup: $(selectors.feedbackPopup),
+						$reviewBoxDefault: $(selectors.reviewBoxDefault),
+						$reviewBoxThankYou: $(selectors.reviewBoxThankYou),
+						$defaultDismissBtn: $(selectors.defaultDismissBtn),
+						$thankYouDismissBtn: $(selectors.thankYouDismissBtn),
+						$feedbackDismissBtn: $(selectors.feedbackDismissBtn),
+						$reminderPopupOptions: $(selectors.reminderPopupOptions),
+						$reminderPopupDismissBtn: $(selectors.reminderPopupDismissBtn)
+					}
+				}
+
+				StickyElementsFreeReview.prototype.bindEvents = function() {
+					const elements  = this.getElements();
+					const selectors = this.getSelectors();
+
+					elements.$body.addClass("has-premio-box");
+					elements.$defaultDismissBtn.on('click', this.toggleReminderPopup.bind(elements));
+					elements.$reminderPopupDismissBtn.on('click', this.toggleReminderPopup.bind(elements, false));
+					elements.$reminderPopupOptions.on('click', this.reminderHandler.bind(this));
+					elements.$thankYouDismissBtn.on('click', this.thankYouDismissHandler.bind(this));
+					elements.$feedbackDismissBtn.on('click', this.feedbackToggle.bind(this, false));
+					elements.$feedbackForm.on('submit', this.feedbackFormHandler.bind(this));
+
+					//close reminder/feedback popup when click outside
+					$(window).on('click', ev => {
+						const $target = $(ev.target);
+						if(
+							elements.$reminderPopup.hasClass('open') &&
+							$target.parents( selectors.reminderPopup ).length === 0
+						) {
+							elements.$reminderPopupDismissBtn.trigger('click');
+						}
+
+						if(
+							elements.$feedbackPopup.hasClass('open') &&
+							$target.parents( selectors.feedbackPopup ).length === 0
+						) {
+							elements.$feedbackDismissBtn.trigger('click');
+						}
+					})
+				}
+
+				StickyElementsFreeReview.prototype.feedbackFormHandler = function(ev) {
+					ev.preventDefault();
+					const elements  = this.getElements();
+					const message   = elements.$feedbackForm.find('#message').val();
+					const rating     = this.rating;
+
+					$.ajax({
+						url: <?php echo wp_json_encode( esc_url_raw( admin_url( 'admin-ajax.php' ) ), JSON_HEX_TAG | JSON_HEX_AMP ); ?>,
+						data: {
+							action: "<?php echo esc_attr( $this->plugin_slug ); ?>_review_box_message",
+							rating: rating,
+							nonce: "<?php echo esc_attr( wp_create_nonce( $this->plugin_slug . '_review_box_message' ) ); ?>",
+							message: message
+						},
+						type: "post",
+					});
+					elements.$feedbackDismissBtn.trigger('click');
+					elements.$reviewBox.remove();
+					elements.$reminderPopup.remove();
+					// send hide request after submitting feedback form
+					this.sendHideRequest( -1 );
+				}
+
+				StickyElementsFreeReview.prototype.thankYouDismissHandler = function() {
+					const elements = this.getElements();
+					elements.$reviewBox.remove();
+					elements.$reminderPopup.remove();
+					this.sendHideRequest( -1 );
+				}
+
+				StickyElementsFreeReview.prototype.reminderHandler = function(ev) {
+					ev.preventDefault();
+					const dataDays = $(ev.target).data("days");
+					const elements = this.getElements();
+
+					elements.$body.removeClass("has-premio-box");
+					elements.$reminderPopupDismissBtn.trigger('click');
+					elements.$reviewBox.remove();
+					this.sendHideRequest( dataDays );
+				}
+
+				StickyElementsFreeReview.prototype.sendHideRequest = function( dataDays = -1 ) {
+					$.ajax({
+						url: <?php echo wp_json_encode( esc_url_raw( admin_url( 'admin-ajax.php' ) ), JSON_HEX_TAG | JSON_HEX_AMP ); ?>,
+						data: "action=<?php echo esc_attr( $this->plugin_slug ); ?>_review_box&days=" + dataDays + "&nonce=<?php echo esc_attr( wp_create_nonce( $this->plugin_slug . '_review_box' ) ); ?>",
+						type: "post",
+					});
+				}
+
+				StickyElementsFreeReview.prototype.toggleReminderPopup = function( action = true ) {
+					if( action ) {
+						this.$reminderPopup.fadeIn(200, function(){
+							$(this).addClass('open')
+						});
+					} else {
+						this.$reminderPopup.fadeOut(200).removeClass('open');
+					}
+				}
+
+				StickyElementsFreeReview.prototype.feedbackToggle = function( action = true ) {
+					const elements = this.getElements();
+					console.log(action);
+					if( action ) {
+						console.log(elements.$feedbackPopup);
+						elements.$feedbackPopup.fadeIn(200, function(){
+							$(this).addClass('open')
+						});
+					} else {
+						elements.$rating.starRating('unload');
+						elements.$reviewBoxDefault.append(`<div class="${this.prefix}-premio-review-box__default__rating"></div>`)
+						elements.$feedbackPopup.fadeOut(200).removeClass('open');
+						this.renderRating();
+					}
+				}
+
+				StickyElementsFreeReview.prototype.renderRating = function() {
+					const self      = this;
+					const elements  = self.getElements();
+					elements.$rating.starRating({
+						initialRating   : self.rating,
+						useFullStars    : true,
+						strokeColor     : '#894A00',
+						strokeWidth     : 10,
+						minRating       : 1,
+						starSize        : 25,
+						callback( currentRate ) {
+							if( currentRate !== 5 ) {
+								self.rating = currentRate;
+								self.feedbackToggle(true);
+							} else {
+								elements.$reviewBoxDefault.hide();
+								elements.$reviewBoxThankYou.show();
+								window.open( self.reviewLink , '_blank');
+								self.sendHideRequest( -1 );
+							}
+						}
+					})
+				}
+
+				new StickyElementsFreeReview();
+
+			})( jQuery )
+		</script>
+		<?php
+	}//end admin_notices()
+}//end class
+
+$sticky_elements_review_box = new Sticky_Elements_Review_Box();

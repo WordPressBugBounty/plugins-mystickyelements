@@ -2,8 +2,8 @@
 Contributors: premio, galdub, tomeraharon
 Tags: whatsapp, contact form, facebook messenger, call now button, instagram
 Requires at least: 4.7
-Tested up to: 7.1
-Stable tag: 2.4.2
+Tested up to: 7.2
+Stable tag: 2.4.3
 Plugin URI: https://premio.io/downloads/mystickyelements/
 License: GPLv3
 
@@ -13,13 +13,13 @@ Get leads with a floating contact form tab, chat & social buttons like Facebook 
 
 <a href="https://premio.io/help/mystickyelements/?utm_source=wordpressorg" target="_blank" title="Support">Support</a> | <a href="https://demo.premio.io/mystickyelements/?utm_source=wordpressorg" target="_blank" title="Premio.io demo site">Demo</a> | <a href="https://premio.io/?utm_source=wordpressorg" target="_blank" title="WordPress plugins">Recommended Plugins</a> | <a href="https://premio.io/downloads/mystickyelements/?utm_source=wordpressorg" target="_blank" title="My Sticky Elements Pro"><strong>Upgrade to Pro ⭐</strong></a>
 
-<strong>Floating form and tabs for your website to help your visitors contact you through WhatsApp chat, Facebook, YouTube, open hours, address, phone number, email or any other important business information</strong>
+<strong>Add a floating form and tabs to your website to help visitors easily contact you through WhatsApp chat, Facebook, phone number, or email, and quickly access your YouTube channel, open hours, address, and any other important business information</strong>
 
 With My Sticky Elements:
 
 * Capture more leads and messages through WhatsApp, Facebook Messenger, and many other chat and social channels
 * Get more followers
-* Show important information such as open hours and address
+* Show important information like open hours and business address
 
 = 🎥 My Sticky Elements overview =
 [youtube  https://www.youtube.com/watch?v=VR9S_yuN1ko]
@@ -341,6 +341,13 @@ A live demo for My Sticky Elements plugin is available at <a href="https://demo.
 9. Change the color of your icons, contact form, text, and anything else!
 
 == Changelog ==
+
+= 2.4.3 =
+Added the ability to search widgets by name.
+Added an option to prevent duplicate contact form submissions by phone number.
+Added merge tag support for all contact form fields.
+Improved widget button positioning when the flyout opens.
+Fixed dynamic sender names in lead notification emails.
 
 = 2.4.2 =
 Improved the export of contact form leads.

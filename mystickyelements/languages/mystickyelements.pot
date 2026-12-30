@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: My Sticky Elements 2.3.9\n"
+"Project-Id-Version: My Sticky Elements 2.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mystickyelements\n"
-"POT-Creation-Date: 2026-10-13 03:16:17+00:00\n"
+"POT-Creation-Date: 2026-12-29 12:21:13+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -24,11 +24,11 @@ msgstr ""
 "X-Textdomain-Support: yes\n"
 "X-Generator: grunt-wp-i18n 1.0.3\n"
 
-#: admin/chatway-plugin.php:48
+#: admin/chatway-plugin.php:49
 msgid "Chatway: Free Live Chat, AI Chatbot"
 msgstr ""
 
-#: admin/chatway-plugin.php:49
+#: admin/chatway-plugin.php:50
 msgid ""
 "Live chat with your website's visitors through your WordPress website. "
 "Chatway includes unlimited chats, an AI support agent chatbot, iOS & "
@@ -36,276 +36,277 @@ msgid ""
 "more."
 msgstr ""
 
-#: admin/chatway-plugin.php:193 recommended-plugins.php:225
+#: admin/chatway-plugin.php:194 recommended-plugins.php:226
 #. translators: %s: Plugin author.
 msgid "By %s"
 msgstr ""
 
-#: admin/chatway-plugin.php:217 recommended-plugins.php:249
+#: admin/chatway-plugin.php:218 recommended-plugins.php:250
 #. translators: %s: Plugin name and version.
 msgid "Install %s now"
 msgstr ""
 
-#: admin/chatway-plugin.php:219 recommended-plugins.php:251
+#: admin/chatway-plugin.php:220 recommended-plugins.php:252
 msgid "Install Now"
 msgstr ""
 
-#: admin/chatway-plugin.php:224 recommended-plugins.php:256
+#: admin/chatway-plugin.php:225 recommended-plugins.php:257
 msgid "Cannot Install"
 msgstr ""
 
-#: admin/chatway-plugin.php:239 recommended-plugins.php:271
+#: admin/chatway-plugin.php:240 recommended-plugins.php:272
 #. translators: %s: Plugin name and version.
 msgid "Update %s now"
 msgstr ""
 
-#: admin/chatway-plugin.php:241 recommended-plugins.php:273
+#: admin/chatway-plugin.php:242 recommended-plugins.php:274
 msgid "Update Now"
 msgstr ""
 
-#: admin/chatway-plugin.php:246 recommended-plugins.php:278
+#: admin/chatway-plugin.php:247 recommended-plugins.php:279
 msgid "Cannot Update"
 msgstr ""
 
-#: admin/chatway-plugin.php:257 recommended-plugins.php:289
+#: admin/chatway-plugin.php:258 recommended-plugins.php:290
 msgid "Active"
 msgstr ""
 
-#: admin/chatway-plugin.php:260 recommended-plugins.php:292
+#: admin/chatway-plugin.php:261 recommended-plugins.php:293
 msgid "Activate"
 msgstr ""
 
-#: admin/chatway-plugin.php:262 recommended-plugins.php:294
+#: admin/chatway-plugin.php:263 recommended-plugins.php:295
 #. translators: %s: Plugin name.
 msgid "Activate %s"
 msgstr ""
 
-#: admin/chatway-plugin.php:273 recommended-plugins.php:305
+#: admin/chatway-plugin.php:274 recommended-plugins.php:306
 msgid "Network Activate"
 msgstr ""
 
-#: admin/chatway-plugin.php:275 recommended-plugins.php:307
+#: admin/chatway-plugin.php:276 recommended-plugins.php:308
 #. translators: %s: Plugin name.
 msgid "Network Activate %s"
 msgstr ""
 
-#: admin/chatway-plugin.php:288 recommended-plugins.php:320
+#: admin/chatway-plugin.php:289 recommended-plugins.php:321
 msgid "Installed"
 msgstr ""
 
-#: admin/chatway-plugin.php:303 recommended-plugins.php:335
+#: admin/chatway-plugin.php:304 recommended-plugins.php:336
 #. translators: %s: Plugin name and version.
 msgid "More information about %s"
 msgstr ""
 
-#: admin/chatway-plugin.php:305 recommended-plugins.php:337
+#: admin/chatway-plugin.php:306 recommended-plugins.php:338
 msgid "More Details"
 msgstr ""
 
-#: admin/chatway-plugin.php:335 recommended-plugins.php:368
+#: admin/chatway-plugin.php:336 recommended-plugins.php:369
 msgid "This plugin doesn&#8217;t work with your versions of WordPress and PHP."
 msgstr ""
 
-#: admin/chatway-plugin.php:339 recommended-plugins.php:372
+#: admin/chatway-plugin.php:340 recommended-plugins.php:373
 #. translators: 1: URL to WordPress Updates screen, 2: URL to Update PHP page.
 msgid ""
 "<a href=\"%1$s\">Please update WordPress</a>, and then <a "
 "href=\"%2$s\">learn more about updating PHP</a>."
 msgstr ""
 
-#: admin/chatway-plugin.php:347 admin/chatway-plugin.php:363
-#: recommended-plugins.php:380 recommended-plugins.php:396
+#: admin/chatway-plugin.php:348 admin/chatway-plugin.php:364
+#: recommended-plugins.php:381 recommended-plugins.php:397
 #. translators: %s: URL to WordPress Updates screen.
 msgid "<a href=\"%s\">Please update WordPress</a>."
 msgstr ""
 
-#: admin/chatway-plugin.php:353 admin/chatway-plugin.php:372
-#: recommended-plugins.php:386 recommended-plugins.php:405
+#: admin/chatway-plugin.php:354 admin/chatway-plugin.php:373
+#: recommended-plugins.php:387 recommended-plugins.php:406
 #. translators: %s: URL to Update PHP page.
 msgid "<a href=\"%s\">Learn more about updating PHP</a>."
 msgstr ""
 
-#: admin/chatway-plugin.php:359 recommended-plugins.php:392
+#: admin/chatway-plugin.php:360 recommended-plugins.php:393
 msgid "This plugin doesn&#8217;t work with your version of WordPress."
 msgstr ""
 
-#: admin/chatway-plugin.php:368 recommended-plugins.php:401
+#: admin/chatway-plugin.php:369 recommended-plugins.php:402
 msgid "This plugin doesn&#8217;t work with your version of PHP."
 msgstr ""
 
-#: admin/chatway-plugin.php:417 recommended-plugins.php:450
+#: admin/chatway-plugin.php:418 recommended-plugins.php:451
 msgid "Last Updated:"
 msgstr ""
 
-#: admin/chatway-plugin.php:420 recommended-plugins.php:453
+#: admin/chatway-plugin.php:421 recommended-plugins.php:454
 #. translators: %s: Human-readable time difference.
 msgid "%s ago"
 msgstr ""
 
-#: admin/chatway-plugin.php:433 recommended-plugins.php:466
+#: admin/chatway-plugin.php:434 recommended-plugins.php:467
 msgid "Less Than 10"
 msgstr ""
 
-#: admin/chatway-plugin.php:439 recommended-plugins.php:472
+#: admin/chatway-plugin.php:440 recommended-plugins.php:473
 #. translators: %s: Number of installations.
 msgid "%s Active Installations"
 msgstr ""
 
-#: admin/chatway-plugin.php:445 recommended-plugins.php:478
+#: admin/chatway-plugin.php:446 recommended-plugins.php:479
 msgid "Untested with your version of WordPress"
 msgstr ""
 
-#: admin/chatway-plugin.php:461 admin/chatway.php:17
+#: admin/chatway-plugin.php:462 admin/chatway.php:23
 msgid "Install Chatway: Live Chat & AI"
 msgstr ""
 
-#: admin/chatway-plugin.php:462 admin/chatway.php:20
+#: admin/chatway-plugin.php:463 admin/chatway.php:26
 msgid "Offer real-time human support or automate support with AI."
 msgstr ""
 
-#: admin/chatway-plugin.php:465 admin/chatway.php:52
+#: admin/chatway-plugin.php:466 admin/chatway.php:58
 msgid "24/7 AI support that handles repetitive questions"
 msgstr ""
 
-#: admin/chatway-plugin.php:466 admin/chatway.php:53
+#: admin/chatway-plugin.php:467 admin/chatway.php:59
 msgid "All chats in one inbox (Website, Email, Messenger, Instagram)"
 msgstr ""
 
-#: admin/chatway-plugin.php:467 admin/chatway.php:54
+#: admin/chatway-plugin.php:468 admin/chatway.php:60
 msgid "WooCommerce integration"
 msgstr ""
 
-#: admin/chatway-plugin.php:468 admin/chatway.php:55
+#: admin/chatway-plugin.php:469 admin/chatway.php:61
 msgid "Custom automations & canned replies"
 msgstr ""
 
-#: admin/chatway-plugin.php:469 admin/chatway.php:56
+#: admin/chatway-plugin.php:470 admin/chatway.php:62
 msgid "Multiple widgets & inboxes"
 msgstr ""
 
-#: admin/chatway-plugin.php:470 admin/chatway.php:57
+#: admin/chatway-plugin.php:471 admin/chatway.php:63
 msgid "Live visitor insights and Multilingual support"
 msgstr ""
 
-#: admin/chatway.php:7
+#: admin/chatway.php:13
 msgid "Add live chat + AI support agent"
 msgstr ""
 
-#: admin/chatway.php:25 admin/stickyelements-settings.php:36
+#: admin/chatway.php:31 admin/stickyelements-settings.php:43
+#: class-mse-help.php:72
 msgid "Add Live Chat"
 msgstr ""
 
-#: admin/chatway.php:27 admin/chatway.php:47
+#: admin/chatway.php:33 admin/chatway.php:53
 msgid "Skip this step by saving the widget"
 msgstr ""
 
-#: admin/chatway.php:32
+#: admin/chatway.php:38
 msgid "Chatway installed successfully! 🚀"
 msgstr ""
 
-#: admin/chatway.php:35
+#: admin/chatway.php:41
 msgid "Talk to your visitors instantly and turn conversations into customers."
 msgstr ""
 
-#: admin/chatway.php:40 admin/stickyelements-dashboard.php:341
+#: admin/chatway.php:46 admin/stickyelements-dashboard.php:356
 msgid "Manage Live Chat"
 msgstr ""
 
-#: admin/chatway.php:61
+#: admin/chatway.php:67
 msgid "Why Chatway?"
 msgstr ""
 
-#: admin/contact-forms.php:56
+#: admin/contact-forms.php:57
 msgid "Show the Contact Form"
 msgstr ""
 
-#: admin/contact-forms.php:67
+#: admin/contact-forms.php:68
 msgid ""
 "Collect form submissions right from sticky side, top, or bottom bar of your "
 "website."
 msgstr ""
 
-#: admin/contact-forms.php:72
+#: admin/contact-forms.php:73
 msgid "Contact form in sticky bar has been turned off."
 msgstr ""
 
-#: admin/contact-forms.php:75 admin/social-media.php:26
+#: admin/contact-forms.php:76 admin/social-media.php:33
 msgid "Turn it on"
 msgstr ""
 
-#: admin/contact-forms.php:77 admin/social-media.php:28
+#: admin/contact-forms.php:78 admin/social-media.php:35
 msgid " to collect user submitted forms from sidebar."
 msgstr ""
 
-#: admin/contact-forms.php:82
+#: admin/contact-forms.php:83
 msgid "Disable Contact Form?"
 msgstr ""
 
-#: admin/contact-forms.php:87
+#: admin/contact-forms.php:88
 msgid ""
 "You are about to disable the <span>contact form</span>. Once disabled, the "
 "contact form will no longer be visible. Only the chat buttons or social "
 "channels will remain visible if they are enabled."
 msgstr ""
 
-#: admin/contact-forms.php:93 admin/social-media.php:55
-#: admin/stickyelements-dashboard.php:81 admin/stickyelements-settings.php:133
+#: admin/contact-forms.php:94 admin/social-media.php:62
+#: admin/stickyelements-dashboard.php:87 admin/stickyelements-settings.php:142
 msgid "Disable anyway"
 msgstr ""
 
-#: admin/contact-forms.php:96 admin/social-media.php:58
-#: admin/stickyelements-dashboard.php:84 admin/stickyelements-settings.php:136
+#: admin/contact-forms.php:97 admin/social-media.php:65
+#: admin/stickyelements-dashboard.php:90 admin/stickyelements-settings.php:145
 msgid "Keep using"
 msgstr ""
 
-#: admin/contact-forms.php:106 admin/social-media.php:38
+#: admin/contact-forms.php:107 admin/social-media.php:45
 msgid "DISABLED"
 msgstr ""
 
-#: admin/contact-forms.php:110
+#: admin/contact-forms.php:111
 msgid "Customize Form Fields"
 msgstr ""
 
 #: admin/contact-forms.php:126 admin/contact-forms.php:173
-#: admin/contact-forms.php:245 admin/contact-forms.php:292
+#: admin/contact-forms.php:256 admin/contact-forms.php:314
 msgid "Field is hidden."
 msgstr ""
 
 #: admin/contact-forms.php:126 admin/contact-forms.php:176
-#: admin/contact-forms.php:245 admin/contact-forms.php:292
+#: admin/contact-forms.php:256 admin/contact-forms.php:314
 msgid "Show the field"
 msgstr ""
 
 #: admin/contact-forms.php:131 admin/contact-forms.php:135
-#: mystickyelements-front.php:366
+#: class-mse-front.php:431
 msgid "Name"
 msgstr ""
 
 #: admin/contact-forms.php:143 admin/contact-forms.php:216
-#: admin/contact-forms.php:261 admin/contact-forms.php:307
-#: admin/contact-forms.php:379 admin/contact-forms.php:440
+#: admin/contact-forms.php:272 admin/contact-forms.php:329
+#: admin/contact-forms.php:401 admin/contact-forms.php:462
 msgid "Show Field"
 msgstr ""
 
 #: admin/contact-forms.php:144 admin/contact-forms.php:217
-#: admin/contact-forms.php:262 admin/contact-forms.php:308
-#: admin/contact-forms.php:380 admin/contact-forms.php:441
+#: admin/contact-forms.php:273 admin/contact-forms.php:330
+#: admin/contact-forms.php:402 admin/contact-forms.php:463
 msgid "Hide Field"
 msgstr ""
 
 #: admin/contact-forms.php:149 admin/contact-forms.php:222
-#: admin/contact-forms.php:267 admin/contact-forms.php:313
-#: admin/contact-forms.php:385 admin/contact-forms.php:447
+#: admin/contact-forms.php:278 admin/contact-forms.php:335
+#: admin/contact-forms.php:407 admin/contact-forms.php:469
 msgid "Required"
 msgstr ""
 
 #: admin/contact-forms.php:157 admin/contact-forms.php:230
-#: admin/contact-forms.php:275 admin/contact-forms.php:321
+#: admin/contact-forms.php:286 admin/contact-forms.php:343
 msgid "The field is hidden and won’t show."
 msgstr ""
 
 #: admin/contact-forms.php:183 admin/contact-forms.php:187
-#: mystickyelements-front.php:367
+#: class-mse-front.php:432
 msgid "Phone"
 msgstr ""
 
@@ -327,330 +328,343 @@ msgid ""
 "selected country"
 msgstr ""
 
-#: admin/contact-forms.php:249 admin/contact-forms.php:253
-#: admin/contact-forms.php:675 admin/help.php:59
-#: mystickyelements-admin.php:1068 mystickyelements-front.php:368
+#: admin/contact-forms.php:234
+msgid "Prevent submissions with the same mobile number"
+msgstr ""
+
+#: admin/contact-forms.php:237 admin/contact-forms.php:293
+msgid "Checked against the leads saved to this site."
+msgstr ""
+
+#: admin/contact-forms.php:260 admin/contact-forms.php:264
+#: admin/contact-forms.php:698 admin/help.php:65 class-mse-admin.php:1144
+#: class-mse-front.php:433
 msgid "Email"
 msgstr ""
 
-#: admin/contact-forms.php:296 admin/contact-forms.php:300
-#: admin/form-leads.php:135 mystickyelements-front.php:369
+#: admin/contact-forms.php:290
+msgid "Prevent submissions with the same email address"
+msgstr ""
+
+#: admin/contact-forms.php:318 admin/contact-forms.php:322
+#: admin/form-leads.php:154 class-mse-front.php:434
 msgid "Message"
 msgstr ""
 
-#: admin/contact-forms.php:339 admin/contact-forms.php:413
-#: admin/contact-forms.php:826 admin/contact-forms.php:884
-#: mystickyelements-admin.php:43 mystickyelements-admin.php:72
+#: admin/contact-forms.php:361 admin/contact-forms.php:435
+#: admin/contact-forms.php:851 admin/contact-forms.php:909
+#: class-mse-admin.php:57 class-mse-admin.php:88
 msgid "Upgrade Now"
 msgstr ""
 
-#: admin/contact-forms.php:349
+#: admin/contact-forms.php:371
 msgid "Show dropdown in contact form"
 msgstr ""
 
-#: admin/contact-forms.php:354 admin/contact-forms.php:860
+#: admin/contact-forms.php:376 admin/contact-forms.php:885
 msgid "Dropdown"
 msgstr ""
 
-#: admin/contact-forms.php:394
+#: admin/contact-forms.php:416
 msgid "Settings"
 msgstr ""
 
-#: admin/contact-forms.php:400
+#: admin/contact-forms.php:422
 msgid "Upgrade to Pro to use dropdown."
 msgstr ""
 
-#: admin/contact-forms.php:422
+#: admin/contact-forms.php:444
 msgid "Add a checkbox that asks for users' consent while submitting a form"
 msgstr ""
 
-#: admin/contact-forms.php:426
+#: admin/contact-forms.php:448
 msgid "Consent Checkbox"
 msgstr ""
 
-#: admin/contact-forms.php:432
+#: admin/contact-forms.php:454
 msgid "Enter contact form conset text"
 msgstr ""
 
-#: admin/contact-forms.php:455
+#: admin/contact-forms.php:477
 msgid "Upgrade to Pro to use Consent Checkbox."
 msgstr ""
 
-#: admin/contact-forms.php:466 upgrade-to-pro.php:162
+#: admin/contact-forms.php:488 upgrade-to-pro.php:181
 msgid ""
 "Add custom fields to your contact form including text, text area, "
 "dropdowns, file upload, website, date, and number fields"
 msgstr ""
 
-#: admin/contact-forms.php:470
+#: admin/contact-forms.php:491
 msgid "Add new field"
 msgstr ""
 
-#: admin/contact-forms.php:482
+#: admin/contact-forms.php:502
 msgid "Contact Tab Settings"
 msgstr ""
 
-#: admin/contact-forms.php:487 admin/social-tab.php:182
+#: admin/contact-forms.php:507 admin/social-tab.php:195
 msgid "Devices"
 msgstr ""
 
-#: admin/contact-forms.php:491 admin/general-settings.php:766
-#: admin/social-tab.php:191
+#: admin/contact-forms.php:511 admin/general-settings.php:817
+#: admin/social-tab.php:204
 msgid "Desktop"
 msgstr ""
 
-#: admin/contact-forms.php:494 admin/general-settings.php:772
-#: admin/social-tab.php:199
+#: admin/contact-forms.php:514 admin/general-settings.php:823
+#: admin/social-tab.php:212
 msgid "Mobile"
 msgstr ""
 
-#: admin/contact-forms.php:500
+#: admin/contact-forms.php:520
 msgid "Direction"
 msgstr ""
 
-#: admin/contact-forms.php:505
+#: admin/contact-forms.php:525
 msgid "LTR"
 msgstr ""
 
-#: admin/contact-forms.php:509
+#: admin/contact-forms.php:529
 msgid "RTL"
 msgstr ""
 
-#: admin/contact-forms.php:518
+#: admin/contact-forms.php:538
 msgid "Change the background color of the floating bar that opens the contact form"
 msgstr ""
 
-#: admin/contact-forms.php:520 admin/contact-forms.php:748
+#: admin/contact-forms.php:540 admin/contact-forms.php:769
 msgid "Background Color:"
 msgstr ""
 
-#: admin/contact-forms.php:532
+#: admin/contact-forms.php:552
 msgid "Change the text color of the floating bar that opens the contact form"
 msgstr ""
 
-#: admin/contact-forms.php:534 admin/contact-forms.php:756
+#: admin/contact-forms.php:554 admin/contact-forms.php:777
 msgid "Text Color:"
 msgstr ""
 
-#: admin/contact-forms.php:546
+#: admin/contact-forms.php:566
 msgid ""
 "The background color of the form that appears when someone hover/clicks to "
 "open the contact form"
 msgstr ""
 
-#: admin/contact-forms.php:548
+#: admin/contact-forms.php:568
 msgid "Form Background Color:"
 msgstr ""
 
-#: admin/contact-forms.php:560
+#: admin/contact-forms.php:580
 msgid ""
 "The headline color of the form that appears when someone hover/clicks to "
 "open the contact form"
 msgstr ""
 
-#: admin/contact-forms.php:562
+#: admin/contact-forms.php:582
 msgid "Form Headline Color:"
 msgstr ""
 
-#: admin/contact-forms.php:575
+#: admin/contact-forms.php:595
 msgid "Change the placeholder color of fields inside the contact form"
 msgstr ""
 
-#: admin/contact-forms.php:577
+#: admin/contact-forms.php:597
 msgid "Placeholder Text Color:"
 msgstr ""
 
-#: admin/contact-forms.php:592
+#: admin/contact-forms.php:612
 msgid "Text in Tab:"
 msgstr ""
 
-#: admin/contact-forms.php:595 admin/contact-forms.php:610
-#: admin/contact-forms.php:767 admin/social-tab.php:310
-#: admin/social-tab.php:328
+#: admin/contact-forms.php:615 admin/contact-forms.php:630
+#: admin/contact-forms.php:788 admin/social-tab.php:331
+#: admin/social-tab.php:349
 msgid "Enter text here..."
 msgstr ""
 
-#: admin/contact-forms.php:600
+#: admin/contact-forms.php:620
 msgid "Contact Form Title"
 msgstr ""
 
-#: admin/contact-forms.php:615
+#: admin/contact-forms.php:635
 msgid "Input field border radius"
 msgstr ""
 
-#: admin/contact-forms.php:625
+#: admin/contact-forms.php:645
 msgid "Enter border radius here..."
 msgstr ""
 
-#: admin/contact-forms.php:639
+#: admin/contact-forms.php:659
 msgid "Save the Leads Locally in Your Website"
 msgstr ""
 
-#: admin/contact-forms.php:648
+#: admin/contact-forms.php:671
+#. translators: %s: Link to the contact leads screen.
 msgid "Save Leads to %s"
 msgstr ""
 
-#: admin/contact-forms.php:648
+#: admin/contact-forms.php:671
 msgid "this site"
 msgstr ""
 
-#: admin/contact-forms.php:653
+#: admin/contact-forms.php:676
 msgid "Save Leads to This Site"
 msgstr ""
 
-#: admin/contact-forms.php:665
+#: admin/contact-forms.php:688
 msgid "Get notified when someone submits a response to the contact form"
 msgstr ""
 
-#: admin/contact-forms.php:668
+#: admin/contact-forms.php:691
 msgid "Send Leads to Your Email"
 msgstr ""
 
-#: admin/contact-forms.php:678
+#: admin/contact-forms.php:701
 msgid "Enter your email"
 msgstr ""
 
-#: admin/contact-forms.php:679
+#: admin/contact-forms.php:702
 msgid "Check your Spam folder and Promotions tab"
 msgstr ""
 
-#: admin/contact-forms.php:682
+#: admin/contact-forms.php:705
 msgid ""
 "If you want to send leads to more than one email address, please add your "
 "email addresses separated by commas"
 msgstr ""
 
-#: admin/contact-forms.php:688
+#: admin/contact-forms.php:711
 msgid "Sender's Name"
 msgstr ""
 
-#: admin/contact-forms.php:692
+#: admin/contact-forms.php:715
 msgid "Enter sender name"
 msgstr ""
 
-#: admin/contact-forms.php:695
+#: admin/contact-forms.php:718
 msgid "The name that will appear as the sender name in your email"
 msgstr ""
 
-#: admin/contact-forms.php:701
+#: admin/contact-forms.php:724
 msgid "Email Subject Line"
 msgstr ""
 
-#: admin/contact-forms.php:705
+#: admin/contact-forms.php:728
 msgid "Enter your email subject line"
 msgstr ""
 
-#: admin/contact-forms.php:708
+#: admin/contact-forms.php:731
 msgid ""
 "The subject line of the emails that you'll recieve from each contact form "
 "submission"
 msgstr ""
 
-#: admin/contact-forms.php:717
+#: admin/contact-forms.php:740
 msgid "Integrate Mailchimp to directly sync email leads on Mailchimp"
 msgstr ""
 
-#: admin/contact-forms.php:720
+#: admin/contact-forms.php:743
 msgid "Send Leads to Mailchimp"
 msgstr ""
 
-#: admin/contact-forms.php:731
+#: admin/contact-forms.php:753
 msgid "Integrate MailPoet to directly sync email leads on MailPoet"
 msgstr ""
 
-#: admin/contact-forms.php:734
+#: admin/contact-forms.php:756
 msgid "Send Leads to MailPoet"
 msgstr ""
 
-#: admin/contact-forms.php:743
+#: admin/contact-forms.php:764
 msgid "Submit Button Settings"
 msgstr ""
 
-#: admin/contact-forms.php:764
+#: admin/contact-forms.php:785
 msgid "Text on the Submit Button"
 msgstr ""
 
-#: admin/contact-forms.php:773
+#: admin/contact-forms.php:794
 msgid "Redirect Visitors after Submission"
 msgstr ""
 
-#: admin/contact-forms.php:788
+#: admin/contact-forms.php:809
 msgid "Thank You Message"
 msgstr ""
 
-#: admin/contact-forms.php:794
+#: admin/contact-forms.php:815
 msgid "Enter thank you message here..."
 msgstr ""
 
-#: admin/contact-forms.php:804
+#: admin/contact-forms.php:825
 msgid "Close Form Automatically after Submission"
 msgstr ""
 
-#: admin/contact-forms.php:817
+#: admin/contact-forms.php:842
 msgid "Close after"
 msgstr ""
 
-#: admin/contact-forms.php:836
+#: admin/contact-forms.php:861
 msgid "Choose which custom field you'd like to add"
 msgstr ""
 
-#: admin/contact-forms.php:840
+#: admin/contact-forms.php:865
 msgid "Text"
 msgstr ""
 
-#: admin/contact-forms.php:844
+#: admin/contact-forms.php:869
 msgid "Text Area"
 msgstr ""
 
-#: admin/contact-forms.php:848
+#: admin/contact-forms.php:873
 msgid "Number"
 msgstr ""
 
-#: admin/contact-forms.php:852 admin/form-leads.php:136
+#: admin/contact-forms.php:877 admin/form-leads.php:155
 msgid "Date"
 msgstr ""
 
-#: admin/contact-forms.php:856
+#: admin/contact-forms.php:881
 msgid "Website"
 msgstr ""
 
-#: admin/contact-forms.php:864
+#: admin/contact-forms.php:889
 msgid "File upload"
 msgstr ""
 
-#: admin/contact-forms.php:868
+#: admin/contact-forms.php:893
 msgid "Country Dropdown"
 msgstr ""
 
-#: admin/contact-forms.php:872
+#: admin/contact-forms.php:897
 msgid "IP Log"
 msgstr ""
 
-#: admin/contact-forms.php:876
+#: admin/contact-forms.php:901
 msgid "reCAPTCHA"
 msgstr ""
 
-#: admin/contact-forms.php:880
+#: admin/contact-forms.php:905
 msgid "Text Block"
 msgstr ""
 
-#: admin/contact-forms.php:905
+#: admin/contact-forms.php:932
 msgid "Select..."
 msgstr ""
 
-#: admin/contact-forms.php:909
+#: admin/contact-forms.php:936
 msgid "Add"
 msgstr ""
 
-#: admin/contact-forms.php:929 admin/stickyelements-settings.php:88
+#: admin/contact-forms.php:956 admin/stickyelements-settings.php:95
 msgid "Save"
 msgstr ""
 
-#: admin/contact-forms.php:936
+#: admin/contact-forms.php:963
 msgid "Upgrade to pro for more options"
 msgstr ""
 
-#: admin/contact-forms.php:942
+#: admin/contact-forms.php:969
 msgid ""
 "The free version allows you to save the form submissions (form leads) "
 "locally to your website. If you want to send leads to your email, or "
@@ -658,338 +672,345 @@ msgid ""
 "the premium version."
 msgstr ""
 
-#: admin/email-signup.php:363
+#: admin/email-signup.php:372
 msgid "We Only Email When It's Worth It"
 msgstr ""
 
-#: admin/email-signup.php:368
+#: admin/email-signup.php:377
 msgid "Plugin updates and features for improved performance"
 msgstr ""
 
-#: admin/email-signup.php:372
+#: admin/email-signup.php:381
 msgid "Important security updates for site safety"
 msgstr ""
 
-#: admin/email-signup.php:377
+#: admin/email-signup.php:386
 msgid "Limited-time offers for WordPress users seeking growth"
 msgstr ""
 
-#: admin/email-signup.php:385
+#: admin/email-signup.php:394
 msgid "Your Email Address"
 msgstr ""
 
-#: admin/email-signup.php:390
+#: admin/email-signup.php:399
 msgid "Count Me In"
 msgstr ""
 
-#: admin/email-signup.php:398
+#: admin/email-signup.php:407
 msgid "Maybe Later"
 msgstr ""
 
-#: admin/email-signup.php:412
+#: admin/email-signup.php:421
 msgid "Website Owners"
 msgstr ""
 
-#: admin/email-signup.php:424
+#: admin/email-signup.php:433
 msgid "No Spam Ever"
 msgstr ""
 
-#: admin/email-signup.php:425
+#: admin/email-signup.php:434
 msgid "Unsubscribe Anytime"
 msgstr ""
 
-#: admin/form-leads.php:8 mystickyelements-admin.php:461
+#: admin/form-leads.php:18 class-mse-admin.php:502
 msgid "Unable to complete your request"
 msgstr ""
 
-#: admin/form-leads.php:85
+#: admin/form-leads.php:31
+#. translators: %d: Number of deleted contact messages.
+msgid "%d message deleted."
+msgid_plural "%d messages deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/form-leads.php:104
 msgid "Contact Form Leads"
 msgstr ""
 
-#: admin/form-leads.php:87
+#: admin/form-leads.php:106
 msgid "View and export all leads collected through your sticky elements."
 msgstr ""
 
-#: admin/form-leads.php:93
+#: admin/form-leads.php:112
 msgid "Export CSV"
 msgstr ""
 
-#: admin/form-leads.php:107 admin/form-leads.php:138 admin/form-leads.php:179
-#: admin/stickyelements-dashboard.php:124
+#: admin/form-leads.php:126 admin/form-leads.php:157 admin/form-leads.php:197
+#: admin/stickyelements-dashboard.php:130
 msgid "Delete"
 msgstr ""
 
-#: admin/form-leads.php:117 admin/form-leads.php:120
+#: admin/form-leads.php:136 admin/form-leads.php:139
 msgid "Search"
 msgstr ""
 
-#: admin/form-leads.php:132
+#: admin/form-leads.php:151
 msgid "Bulk"
 msgstr ""
 
-#: admin/form-leads.php:133
+#: admin/form-leads.php:152
 msgid "Widget Name"
 msgstr ""
 
-#: admin/form-leads.php:134
+#: admin/form-leads.php:153
 msgid "Contact"
 msgstr ""
 
-#: admin/form-leads.php:137
+#: admin/form-leads.php:156
 msgid "URL"
 msgstr ""
 
-#: admin/form-leads.php:151
+#: admin/form-leads.php:169
 msgid "Name: "
 msgstr ""
 
-#: admin/form-leads.php:154
+#: admin/form-leads.php:172
 msgid "Phone: "
 msgstr ""
 
-#: admin/form-leads.php:157
+#: admin/form-leads.php:175
 msgid "Email: "
 msgstr ""
 
-#: admin/form-leads.php:160
+#: admin/form-leads.php:178
 msgid "IP Address: "
 msgstr ""
 
-#: admin/form-leads.php:163
+#: admin/form-leads.php:181
 msgid "Dropdown: "
 msgstr ""
 
-#: admin/form-leads.php:189
+#: admin/form-leads.php:207
 msgid "No records found related to your search."
 msgstr ""
 
-#: admin/form-leads.php:190
+#: admin/form-leads.php:208
 msgid "Back to all records"
 msgstr ""
 
-#: admin/form-leads.php:229
+#: admin/form-leads.php:249
 msgid "Delete all leads permanently"
 msgstr ""
 
-#: admin/form-leads.php:230
+#: admin/form-leads.php:250
 msgid "This will permanently delete all leads from the database."
 msgstr ""
 
-#: admin/form-leads.php:238
+#: admin/form-leads.php:258
 msgid "Delete All Leads"
 msgstr ""
 
-#: admin/form-leads.php:246
+#: admin/form-leads.php:265
 msgid "No contact form leads found!"
 msgstr ""
 
-#: admin/general-settings.php:44
+#: admin/general-settings.php:50
 msgid "Display & Behavior Settings"
 msgstr ""
 
-#: admin/general-settings.php:49
+#: admin/general-settings.php:55
 msgid "Templates"
 msgstr ""
 
-#: admin/general-settings.php:53
+#: admin/general-settings.php:59
 msgid "Default"
 msgstr ""
 
-#: admin/general-settings.php:54
+#: admin/general-settings.php:60
 msgid "Sharp "
 msgstr ""
 
-#: admin/general-settings.php:55
+#: admin/general-settings.php:61
 msgid "Rounded"
 msgstr ""
 
-#: admin/general-settings.php:56
+#: admin/general-settings.php:62
 msgid "Leaf right"
 msgstr ""
 
-#: admin/general-settings.php:57
+#: admin/general-settings.php:63
 msgid "Round"
 msgstr ""
 
-#: admin/general-settings.php:58
+#: admin/general-settings.php:64
 msgid "Diamond"
 msgstr ""
 
-#: admin/general-settings.php:59
+#: admin/general-settings.php:65
 msgid "Leaf left"
 msgstr ""
 
-#: admin/general-settings.php:60
+#: admin/general-settings.php:66
 msgid "Arrow"
 msgstr ""
 
-#: admin/general-settings.php:61
+#: admin/general-settings.php:67
 msgid "Triangle"
 msgstr ""
 
-#: admin/general-settings.php:68
+#: admin/general-settings.php:74
 msgid "Position on Desktop"
 msgstr ""
 
-#: admin/general-settings.php:72 admin/general-settings.php:93
-#: admin/general-settings.php:106
+#: admin/general-settings.php:78 admin/general-settings.php:99
+#: admin/general-settings.php:112 admin/general-settings.php:544
 msgid "Left"
 msgstr ""
 
-#: admin/general-settings.php:73 admin/general-settings.php:94
-#: admin/general-settings.php:107
+#: admin/general-settings.php:79 admin/general-settings.php:100
+#: admin/general-settings.php:113 admin/general-settings.php:545
 msgid "Right"
 msgstr ""
 
-#: admin/general-settings.php:74 admin/general-settings.php:109
+#: admin/general-settings.php:80 admin/general-settings.php:115
 msgid "Bottom"
 msgstr ""
 
-#: admin/general-settings.php:88
+#: admin/general-settings.php:94
 msgid "Position on Screen"
 msgstr ""
 
-#: admin/general-settings.php:92
+#: admin/general-settings.php:98
 msgid "Center"
 msgstr ""
 
-#: admin/general-settings.php:101
+#: admin/general-settings.php:107
 msgid "Position on Mobile"
 msgstr ""
 
-#: admin/general-settings.php:108
+#: admin/general-settings.php:114
 msgid "Top"
 msgstr ""
 
-#: admin/general-settings.php:127
+#: admin/general-settings.php:133
 msgid "Configure when the tabs will slide out with the full text"
 msgstr ""
 
-#: admin/general-settings.php:129
+#: admin/general-settings.php:135
 msgid "Open Tabs When"
 msgstr ""
 
-#: admin/general-settings.php:137
+#: admin/general-settings.php:143
 msgid "Hover"
 msgstr ""
 
-#: admin/general-settings.php:143
+#: admin/general-settings.php:149
 msgid "Click"
 msgstr ""
 
-#: admin/general-settings.php:156
+#: admin/general-settings.php:162
 msgid ""
 "If enabled, first click would open the flyout menu and second click would "
 "take users to the actual link"
 msgstr ""
 
-#: admin/general-settings.php:158
+#: admin/general-settings.php:164
 msgid "Flyout Option"
 msgstr ""
 
-#: admin/general-settings.php:167
+#: admin/general-settings.php:173
 msgid "First click opens the flyout"
 msgstr ""
 
-#: admin/general-settings.php:173
+#: admin/general-settings.php:179
 msgid "First click opens the link"
 msgstr ""
 
-#: admin/general-settings.php:184
+#: admin/general-settings.php:190
 msgid "Font Family"
 msgstr ""
 
-#: admin/general-settings.php:188
+#: admin/general-settings.php:194
 msgid "Select font family"
 msgstr ""
 
-#: admin/general-settings.php:209
+#: admin/general-settings.php:215
 msgid ""
 "Disabling the feature will stop loading the fonts from  Google's server and "
 "you have to manually load the font to make it work"
 msgstr ""
 
-#: admin/general-settings.php:211
+#: admin/general-settings.php:217
 msgid "Load Google Fonts from Google (By Default Stays Turned On)"
 msgstr ""
 
-#: admin/general-settings.php:225
+#: admin/general-settings.php:231
 msgid "Desktop Widget Size"
 msgstr ""
 
-#: admin/general-settings.php:230 admin/general-settings.php:245
+#: admin/general-settings.php:236 admin/general-settings.php:251
 msgid "Small"
 msgstr ""
 
-#: admin/general-settings.php:231 admin/general-settings.php:246
+#: admin/general-settings.php:237 admin/general-settings.php:252
 msgid "Medium"
 msgstr ""
 
-#: admin/general-settings.php:232 admin/general-settings.php:247
+#: admin/general-settings.php:238 admin/general-settings.php:253
 msgid "Large"
 msgstr ""
 
-#: admin/general-settings.php:233
+#: admin/general-settings.php:239
 msgid "Extra Large"
 msgstr ""
 
-#: admin/general-settings.php:240
+#: admin/general-settings.php:246
 msgid "Mobile Widget Size"
 msgstr ""
 
-#: admin/general-settings.php:254
+#: admin/general-settings.php:260
 msgid "Entry Effect"
 msgstr ""
 
-#: admin/general-settings.php:259
+#: admin/general-settings.php:265
 msgid "None"
 msgstr ""
 
-#: admin/general-settings.php:260
+#: admin/general-settings.php:266
 msgid "Bounce In (Pro)"
 msgstr ""
 
-#: admin/general-settings.php:261
+#: admin/general-settings.php:267
 msgid "Shake (Pro)"
 msgstr ""
 
-#: admin/general-settings.php:262
+#: admin/general-settings.php:268
 msgid "Slide in"
 msgstr ""
 
-#: admin/general-settings.php:263
+#: admin/general-settings.php:269
 msgid "Fade"
 msgstr ""
 
-#: admin/general-settings.php:264
+#: admin/general-settings.php:270
 msgid "Pulse (Pro)"
 msgstr ""
 
-#: admin/general-settings.php:272
+#: admin/general-settings.php:278
 msgid ""
 "When the visitor opens the website, the selected channel tab or contact "
 "form will be opened by default. If the visitor closes the tab, hovers over "
 "another channel icon, or visits the channel link it would remain closed."
 msgstr ""
 
-#: admin/general-settings.php:274
+#: admin/general-settings.php:280
 msgid "Open Tab by Default"
 msgstr ""
 
-#: admin/general-settings.php:288
+#: admin/general-settings.php:298
 msgid "Select Channel"
 msgstr ""
 
-#: admin/general-settings.php:290
+#: admin/general-settings.php:300
 msgid "Select open channel"
 msgstr ""
 
-#: admin/general-settings.php:295 admin/stickyelements-settings.php:21
-#: admin/stickyelements-settings.php:53
+#: admin/general-settings.php:308 admin/stickyelements-settings.php:28
+#: admin/stickyelements-settings.php:60
 msgid "Contact Form"
 msgstr ""
 
-#: admin/general-settings.php:313
+#: admin/general-settings.php:326
 msgid ""
 "Your My Sticky Elements widget will first appear to the user according to "
 "the selected trigger. After the widget appeared for the first time, it'll "
@@ -997,27 +1018,27 @@ msgid ""
 "expects it to always appear"
 msgstr ""
 
-#: admin/general-settings.php:315
+#: admin/general-settings.php:328
 msgid "Display After"
 msgstr ""
 
-#: admin/general-settings.php:321
+#: admin/general-settings.php:334
 msgid "seconds on the page"
 msgstr ""
 
-#: admin/general-settings.php:330
+#: admin/general-settings.php:343
 msgid "Set a scroll percentage after which the widget becomes visible"
 msgstr ""
 
-#: admin/general-settings.php:332
+#: admin/general-settings.php:345
 msgid "Visible after Scrolling"
 msgstr ""
 
-#: admin/general-settings.php:339
+#: admin/general-settings.php:352
 msgid "% of the page"
 msgstr ""
 
-#: admin/general-settings.php:351 upgrade-to-pro.php:190
+#: admin/general-settings.php:364 upgrade-to-pro.php:209
 msgid ""
 "Show or don't show the widget on specific pages. You can use rules like "
 "contains, exact match, starts with, and ends with. WordPress pages, posts, "
@@ -1025,31 +1046,31 @@ msgid ""
 "can choose any products or only the products that are currently on sale."
 msgstr ""
 
-#: admin/general-settings.php:353
+#: admin/general-settings.php:366
 msgid "Show on Pages"
 msgstr ""
 
-#: admin/general-settings.php:375 admin/general-settings.php:409
-#: admin/general-settings.php:440 admin/general-settings.php:699
+#: admin/general-settings.php:388 admin/general-settings.php:422
+#: admin/general-settings.php:453 admin/general-settings.php:750
 msgid "Add Rule"
 msgstr ""
 
-#: admin/general-settings.php:378 admin/general-settings.php:410
-#: admin/general-settings.php:441 admin/general-settings.php:700
+#: admin/general-settings.php:391 admin/general-settings.php:423
+#: admin/general-settings.php:454 admin/general-settings.php:751
 msgid "Remove Rules"
 msgstr ""
 
-#: admin/general-settings.php:390 upgrade-to-pro.php:206
+#: admin/general-settings.php:403 upgrade-to-pro.php:225
 msgid ""
 "Display the widget on specific days and hours based on your opening days "
 "and hours"
 msgstr ""
 
-#: admin/general-settings.php:392
+#: admin/general-settings.php:405
 msgid "Days and Hours"
 msgstr ""
 
-#: admin/general-settings.php:420
+#: admin/general-settings.php:433
 msgid ""
 "Set the date and time for when you want the widget to start showing and the "
 "time you would like it to stop showing. You can add up to 12 combinations "
@@ -1057,102 +1078,110 @@ msgid ""
 "upcoming limited-time offer."
 msgstr ""
 
-#: admin/general-settings.php:422
+#: admin/general-settings.php:435
 msgid "Date Scheduling"
 msgstr ""
 
-#: admin/general-settings.php:454 upgrade-to-pro.php:194
+#: admin/general-settings.php:467 upgrade-to-pro.php:213
 msgid ""
 "Target your widget to specific countries. You can create different widgets "
 "for different countries"
 msgstr ""
 
-#: admin/general-settings.php:456
+#: admin/general-settings.php:469
 msgid "Country Targeting"
 msgstr ""
 
-#: admin/general-settings.php:461 admin/general-settings.php:464
+#: admin/general-settings.php:474 admin/general-settings.php:477
 msgid "All countries"
 msgstr ""
 
-#: admin/general-settings.php:474
+#: admin/general-settings.php:487
 msgid "Add a line between various channels to show separation"
 msgstr ""
 
-#: admin/general-settings.php:477
+#: admin/general-settings.php:490
 msgid "Show Separator Between Channels"
 msgstr ""
 
-#: admin/general-settings.php:489
+#: admin/general-settings.php:502
 msgid "Separator Color"
 msgstr ""
 
-#: admin/general-settings.php:495
+#: admin/general-settings.php:508
 msgid "Separator Width"
 msgstr ""
 
-#: admin/general-settings.php:506
+#: admin/general-settings.php:519
 msgid "More Settings"
 msgstr ""
 
-#: admin/general-settings.php:513
+#: admin/general-settings.php:534
+msgid "Choose where the bar should stay on the screen when opening the flyout"
+msgstr ""
+
+#: admin/general-settings.php:536
+msgid "Bar position when opening the flyout"
+msgstr ""
+
+#: admin/general-settings.php:564
 msgid "On-Screen Position Y Desktop"
 msgstr ""
 
-#: admin/general-settings.php:535
+#: admin/general-settings.php:586
 msgid "On-Screen Position Y Mobile"
 msgstr ""
 
-#: admin/general-settings.php:560
+#: admin/general-settings.php:611
 msgid ""
 "When turned on (on mobile), the first tap, will show the hover text first "
 "and it'll stay until the second tap"
 msgstr ""
 
-#: admin/general-settings.php:562
+#: admin/general-settings.php:613
 msgid "Improved Mobile Behavior"
 msgstr ""
 
-#: admin/general-settings.php:571
+#: admin/general-settings.php:622
 msgid "First tap opens link"
 msgstr ""
 
-#: admin/general-settings.php:577
+#: admin/general-settings.php:628
 msgid "First tap opens flyout"
 msgstr ""
 
-#: admin/general-settings.php:591
+#: admin/general-settings.php:642
 msgid "If enabled, you can track clicks to your widget using "
 msgstr ""
 
-#: admin/general-settings.php:591 upgrade-to-pro.php:209
+#: admin/general-settings.php:642 upgrade-to-pro.php:228
 msgid "Google Analytics"
 msgstr ""
 
-#: admin/general-settings.php:593
+#: admin/general-settings.php:644
 msgid "Google Analytics Events"
 msgstr ""
 
-#: admin/general-settings.php:612 upgrade-to-pro.php:202
+#: admin/general-settings.php:663 upgrade-to-pro.php:221
 msgid ""
 "Show the widget only to visitors who come from specific traffic sources "
 "including direct traffic, social networks, search engines, Google Ads, or "
 "any other traffic source"
 msgstr ""
 
-#: admin/general-settings.php:614
+#: admin/general-settings.php:665
 msgid "Traffic Source"
 msgstr ""
 
-#: admin/general-settings.php:628
+#: admin/general-settings.php:679
 msgid "Show the widget to visitors who arrived to your website from direct traffic"
 msgstr ""
 
-#: admin/general-settings.php:631
+#: admin/general-settings.php:682
 msgid "Direct Visit"
 msgstr ""
 
-#: admin/general-settings.php:641
+#: admin/general-settings.php:692
 msgid ""
 "Show the widget to visitors who arrived to your website from social "
 "networks including: Facebook, Twitter, Pinterest, Instagram, Google+, "
@@ -1160,97 +1189,97 @@ msgid ""
 "more"
 msgstr ""
 
-#: admin/general-settings.php:644
+#: admin/general-settings.php:695
 msgid "Social Networks"
 msgstr ""
 
-#: admin/general-settings.php:654
+#: admin/general-settings.php:705
 msgid ""
 "Show the widget to visitors who arrived from search engines including: "
 "Google, Bing, Yahoo!, Yandex, AOL, Ask, WOW,  WebCrawler, Baidu and more"
 msgstr ""
 
-#: admin/general-settings.php:657
+#: admin/general-settings.php:708
 msgid "Search Engines"
 msgstr ""
 
-#: admin/general-settings.php:667
+#: admin/general-settings.php:718
 msgid "Show the widget to visitors who arrived from Google Ads"
 msgstr ""
 
-#: admin/general-settings.php:670
+#: admin/general-settings.php:721
 msgid "Google Ads"
 msgstr ""
 
-#: admin/general-settings.php:676
+#: admin/general-settings.php:727
 msgid "Specific URL"
 msgstr ""
 
-#: admin/general-settings.php:680
+#: admin/general-settings.php:731
 msgid "Contains"
 msgstr ""
 
-#: admin/general-settings.php:681
+#: admin/general-settings.php:732
 msgid "Not Contains"
 msgstr ""
 
-#: admin/general-settings.php:710
+#: admin/general-settings.php:761
 msgid ""
 "The form will automatically open up on page load until the user closes the "
 "form or fills out the form"
 msgstr ""
 
-#: admin/general-settings.php:712
+#: admin/general-settings.php:763
 msgid "Open the Form Automatically"
 msgstr ""
 
-#: admin/general-settings.php:722
+#: admin/general-settings.php:773
 msgid "Display After "
 msgstr ""
 
-#: admin/general-settings.php:724
+#: admin/general-settings.php:775
 msgid " seconds on the page"
 msgstr ""
 
-#: admin/general-settings.php:735
+#: admin/general-settings.php:786
 msgid "If enabled, a small black button will appear on top to minimize the widget"
 msgstr ""
 
-#: admin/general-settings.php:738
+#: admin/general-settings.php:789
 msgid "Minimize Tab"
 msgstr ""
 
-#: admin/general-settings.php:755
+#: admin/general-settings.php:806
 msgid ""
 "If enabled, the widget will be hidden by default and will show an icon "
 "instead to restore to its full size"
 msgstr ""
 
-#: admin/general-settings.php:758
+#: admin/general-settings.php:809
 msgid "Minimized Bar on Load"
 msgstr ""
 
-#: admin/general-settings.php:786
+#: admin/general-settings.php:837
 msgid "Write custom CSS to customize the tabs"
 msgstr ""
 
-#: admin/general-settings.php:788
+#: admin/general-settings.php:839
 msgid "Tabs CSS"
 msgstr ""
 
-#: admin/general-settings.php:804
+#: admin/general-settings.php:855
 msgid "Write custom CSS to customize the form"
 msgstr ""
 
-#: admin/general-settings.php:806
+#: admin/general-settings.php:857
 msgid "Form CSS"
 msgstr ""
 
-#: admin/general-settings.php:817
+#: admin/general-settings.php:868
 msgid "Less Settings"
 msgstr ""
 
-#: admin/help.php:20
+#: admin/help.php:26
 msgid "Powered by "
 msgstr ""
 
@@ -1258,306 +1287,307 @@ msgstr ""
 msgid "Premio"
 msgstr ""
 
-#: admin/help.php:25 mystickyelements-admin.php:87
+#: admin/help.php:31 class-mse-admin.php:107
 msgid "Need help?"
 msgstr ""
 
-#: admin/help.php:26 mystickyelements-admin.php:895
+#: admin/help.php:32 class-mse-admin.php:952
 msgid "Close"
 msgstr ""
 
-#: admin/help.php:32
+#: admin/help.php:38
 msgid "Support"
 msgstr ""
 
-#: admin/help.php:54
+#: admin/help.php:60 class-mse-help.php:89
 msgid "Contact Us"
 msgstr ""
 
-#: admin/help.php:57
+#: admin/help.php:63
 msgid ""
 "Are you experiencing any issues with My Sticky Elements? Please let us "
 "know, we’d be happy to help 🙏"
 msgstr ""
 
-#: admin/help.php:62
+#: admin/help.php:68
 msgid "How can I help you?"
 msgstr ""
 
-#: admin/help.php:65 admin/help.php:116
+#: admin/help.php:71 admin/help.php:122
 msgid "Chat"
 msgstr ""
 
-#: admin/help.php:105
+#: admin/help.php:111
 msgid "Sending Request..."
 msgstr ""
 
-#: admin/help.php:122
+#: admin/help.php:128
 msgid "Done!"
 msgstr ""
 
-#: admin/help.php:129
+#: admin/help.php:135
 msgid "Your message is sent successfully."
 msgstr ""
 
-#: admin/help.php:135
+#: admin/help.php:144
+#. translators: %1$s: Support email link.
 msgid "There is some problem in sending request. Please send us mail on %1$s"
 msgstr ""
 
-#: admin/partials/date-rules.php:6
+#: admin/partials/date-rules.php:15
 msgid "Start date "
 msgstr ""
 
-#: admin/partials/date-rules.php:9
+#: admin/partials/date-rules.php:18
 msgid ""
 "Schedule a date from which the widget will be displayed (the starting date "
 "is included)"
 msgstr ""
 
-#: admin/partials/date-rules.php:15
+#: admin/partials/date-rules.php:24
 msgid "Start time "
 msgstr ""
 
-#: admin/partials/date-rules.php:22
+#: admin/partials/date-rules.php:31
 msgid "End date "
 msgstr ""
 
-#: admin/partials/date-rules.php:25
+#: admin/partials/date-rules.php:34
 msgid ""
 "Schedule a date from which the widget will stop being displayed (the end "
 "date is included)"
 msgstr ""
 
-#: admin/partials/date-rules.php:31
+#: admin/partials/date-rules.php:40
 msgid "End time "
 msgstr ""
 
-#: admin/partials/page-rule.php:3
+#: admin/partials/page-rule.php:10
 msgid "Link that contain"
 msgstr ""
 
-#: admin/partials/page-rule.php:4
+#: admin/partials/page-rule.php:11
 msgid "A specific link"
 msgstr ""
 
-#: admin/partials/page-rule.php:5
+#: admin/partials/page-rule.php:12
 msgid "Links starting with"
 msgstr ""
 
-#: admin/partials/page-rule.php:6
+#: admin/partials/page-rule.php:13
 msgid "Links ending with"
 msgstr ""
 
-#: admin/partials/page-rule.php:7
+#: admin/partials/page-rule.php:14
 msgid "WordPress Pages"
 msgstr ""
 
-#: admin/partials/page-rule.php:8
+#: admin/partials/page-rule.php:15
 msgid "WordPress Posts"
 msgstr ""
 
-#: admin/partials/page-rule.php:9
+#: admin/partials/page-rule.php:16
 msgid "WordPress Categories"
 msgstr ""
 
-#: admin/partials/page-rule.php:10
+#: admin/partials/page-rule.php:17
 msgid "WordPress Tags"
 msgstr ""
 
-#: admin/partials/page-rule.php:13
+#: admin/partials/page-rule.php:20
 msgid "WooCommerce products"
 msgstr ""
 
-#: admin/partials/page-rule.php:14
+#: admin/partials/page-rule.php:21
 msgid "WooCommerce products on sale"
 msgstr ""
 
-#: admin/partials/page-rule.php:23
+#: admin/partials/page-rule.php:30
 msgid "Show on"
 msgstr ""
 
-#: admin/partials/page-rule.php:24
+#: admin/partials/page-rule.php:31
 msgid "Don't show on"
 msgstr ""
 
-#: admin/partials/page-rule.php:29
+#: admin/partials/page-rule.php:36
 msgid "Select Rule"
 msgstr ""
 
-#: admin/partials/page-rule.php:42
+#: admin/partials/page-rule.php:48
 msgid "Pages"
 msgstr ""
 
-#: admin/partials/page-rule.php:43
+#: admin/partials/page-rule.php:49
 msgid "Posts"
 msgstr ""
 
-#: admin/partials/page-rule.php:44
+#: admin/partials/page-rule.php:50
 msgid "Categories"
 msgstr ""
 
-#: admin/partials/page-rule.php:45
+#: admin/partials/page-rule.php:51
 msgid "Tags"
 msgstr ""
 
-#: admin/partials/page-rule.php:46 admin/partials/page-rule.php:47
+#: admin/partials/page-rule.php:52 admin/partials/page-rule.php:53
 msgid "Products"
 msgstr ""
 
-#: admin/partials/page-rule.php:61 admin/partials/page-rule.php:66
+#: admin/partials/page-rule.php:67 admin/partials/page-rule.php:72
 msgid "All Pages"
 msgstr ""
 
-#: admin/partials/page-rule.php:85
+#: admin/partials/page-rule.php:91
 msgid "All Posts"
 msgstr ""
 
-#: admin/partials/page-rule.php:104
+#: admin/partials/page-rule.php:110
 msgid "All Categories"
 msgstr ""
 
-#: admin/partials/page-rule.php:128
+#: admin/partials/page-rule.php:134
 msgid "All Tags"
 msgstr ""
 
-#: admin/partials/page-rule.php:153 admin/partials/page-rule.php:176
+#: admin/partials/page-rule.php:159 admin/partials/page-rule.php:182
 msgid "All Products"
 msgstr ""
 
-#: admin/social-media.php:15
+#: admin/social-media.php:22
 msgid "Show Chat & Social Icons"
 msgstr ""
 
-#: admin/social-media.php:23
+#: admin/social-media.php:30
 msgid "Social channels in sticky bar has been turned off."
 msgstr ""
 
-#: admin/social-media.php:32
+#: admin/social-media.php:39
 msgid "Enable your preferred social channels"
 msgstr ""
 
-#: admin/social-media.php:44
+#: admin/social-media.php:51
 msgid "Disable Social Channels?"
 msgstr ""
 
-#: admin/social-media.php:49
+#: admin/social-media.php:56
 msgid ""
 "You are about to disable the <span>social channels and chat options</span>. "
 "Once disabled, they will no longer be visible. Only the contact form will "
 "appear if it is enabled."
 msgstr ""
 
-#: admin/social-media.php:64
+#: admin/social-media.php:71
 msgid "Quick Search"
 msgstr ""
 
-#: admin/social-media.php:128
+#: admin/social-media.php:145
 msgid "Show More Channels"
 msgstr ""
 
-#: admin/social-media.php:132
+#: admin/social-media.php:149
 msgid "Custom Channel"
 msgstr ""
 
-#: admin/social-media.php:142
+#: admin/social-media.php:159
 msgid ""
 "Use custom channels to link to any web page, social service or even custom "
 "JavaScript code. "
 msgstr ""
 
-#: admin/social-media.php:142
+#: admin/social-media.php:159
 msgid "Learn more"
 msgstr ""
 
-#: admin/social-media.php:144
+#: admin/social-media.php:161
 msgid "How custom channels work?"
 msgstr ""
 
-#: admin/social-media.php:148 admin/social-media.php:149
+#: admin/social-media.php:165 admin/social-media.php:166
 msgid "Custom Shortcode"
 msgstr ""
 
-#: admin/social-media.php:159
+#: admin/social-media.php:176
 msgid "Add a custom shortcode/Iframe/HTML to your widget. Learn more or check out "
 msgstr ""
 
-#: admin/social-media.php:159
+#: admin/social-media.php:176
 msgid "some inspirations"
 msgstr ""
 
-#: admin/social-media.php:160
+#: admin/social-media.php:177
 msgid "How shortcodes work?"
 msgstr ""
 
-#: admin/social-media.php:180
+#: admin/social-media.php:197
 msgid "Customize Channel Specific Behavior"
 msgstr ""
 
-#: admin/social-tab.php:150
+#: admin/social-tab.php:155
 msgid "Icon Link"
 msgstr ""
 
-#: admin/social-tab.php:210
+#: admin/social-tab.php:223
 msgid "Open Link in a New Tab"
 msgstr ""
 
-#: admin/social-tab.php:225
+#: admin/social-tab.php:238
 msgid "Appearance Settings"
 msgstr ""
 
-#: admin/social-tab.php:233
+#: admin/social-tab.php:250
 msgid "Upload Custom Icon"
 msgstr ""
 
-#: admin/social-tab.php:243
+#: admin/social-tab.php:260
 msgid "Stretch custom icon"
 msgstr ""
 
-#: admin/social-tab.php:251
+#: admin/social-tab.php:268
 msgid "Select FontAwesome Icon"
 msgstr ""
 
-#: admin/social-tab.php:261
+#: admin/social-tab.php:282
 msgid "Channel Type"
 msgstr ""
 
-#: admin/social-tab.php:265 mystickyelements-front.php:855
+#: admin/social-tab.php:286 class-mse-front.php:947
 msgid "Custom channel"
 msgstr ""
 
-#: admin/social-tab.php:280
+#: admin/social-tab.php:301
 msgid "Background Color"
 msgstr ""
 
-#: admin/social-tab.php:289
+#: admin/social-tab.php:310
 msgid "Icon Color"
 msgstr ""
 
-#: admin/social-tab.php:299
+#: admin/social-tab.php:320
 msgid "Icon Text Color"
 msgstr ""
 
-#: admin/social-tab.php:307
+#: admin/social-tab.php:328
 msgid "Icon Text"
 msgstr ""
 
-#: admin/social-tab.php:316
+#: admin/social-tab.php:337
 msgid "Icon Text Size"
 msgstr ""
 
-#: admin/social-tab.php:319
+#: admin/social-tab.php:340
 msgid "Enter font size here..."
 msgstr ""
 
-#: admin/social-tab.php:325
+#: admin/social-tab.php:346
 msgid "Flyout Text"
 msgstr ""
 
-#: admin/social-tab.php:336
+#: admin/social-tab.php:360
 msgid "Pre Set Message"
 msgstr ""
 
-#: admin/social-tab.php:339
+#: admin/social-tab.php:363
 msgid ""
 "Add your own pre-set message that's automatically added to the user's "
 "message. You can also use merge tags and add the URL or the title of the "
@@ -1566,51 +1596,51 @@ msgid ""
 "visitor messages you"
 msgstr ""
 
-#: admin/social-tab.php:345
+#: admin/social-tab.php:369
 msgid "Enter message here..."
 msgstr ""
 
-#: admin/social-tab.php:353
+#: admin/social-tab.php:377
 msgid "{title} tag grabs the page title of the webpage"
 msgstr ""
 
-#: admin/social-tab.php:359
+#: admin/social-tab.php:383
 msgid "{url} tag grabs the URL of the webpage"
 msgstr ""
 
-#: admin/social-tab.php:369
+#: admin/social-tab.php:397
 msgid "Use WhatsApp Web directly on desktop"
 msgstr ""
 
-#: admin/social-tab.php:373
+#: admin/social-tab.php:401
 msgid ""
 "Automatically send desktop visitors to WhatsApp Web by turning on the "
 "feature"
 msgstr ""
 
-#: admin/social-tab.php:389
+#: admin/social-tab.php:417
 msgid "Remove channel"
 msgstr ""
 
-#: admin/sticktelements-preview.php:307
+#: admin/sticktelements-preview.php:352
 msgid ""
 "The default template is the only template that is currently available for "
 "the mobile top/bottom position"
 msgstr ""
 
-#: admin/sticktelements-preview.php:311
+#: admin/sticktelements-preview.php:362
 msgid "Live Preview"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:32
+#: admin/stickyelements-dashboard.php:38
 msgid "Dashboard"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:37
+#: admin/stickyelements-dashboard.php:43
 msgid "Create a New Widget"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:45
+#: admin/stickyelements-dashboard.php:51
 msgid "Status"
 msgstr ""
 
@@ -1618,421 +1648,753 @@ msgstr ""
 msgid "My Sticky Elements"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:47 admin/stickyelements-dashboard.php:98
+#: admin/stickyelements-dashboard.php:53 admin/stickyelements-dashboard.php:104
 msgid "Edit"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:48
+#: admin/stickyelements-dashboard.php:54
 msgid "Quick Action"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:72 admin/stickyelements-settings.php:125
-#: recommended-plugins.php:494
+#: admin/stickyelements-dashboard.php:78 admin/stickyelements-settings.php:134
+#: recommended-plugins.php:495
 msgid "Are you sure?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:76
+#: admin/stickyelements-dashboard.php:82
 msgid ""
 "You're about to turn off the widget. By turning it off, this widget won't "
 "appear on your website. Are you sure?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:116
+#: admin/stickyelements-dashboard.php:122
 msgid "Duplicate"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:131
+#: admin/stickyelements-dashboard.php:137
 msgid "Are you sure about deleting the widget?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:139
+#: admin/stickyelements-dashboard.php:145
 msgid ""
 "Are you sure want to delete the widget? By doing this, you'll delete your "
 "saved settings, channels, & information within the widget. You will lose "
 "the widget permanently and will not be able to retrieve it."
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:143
-#: admin/stickyelements-dashboard.php:158
-#: admin/stickyelements-dashboard.php:447
-#: mystickyelements-deactivate-form.php:141
+#: admin/stickyelements-dashboard.php:149
+#: admin/stickyelements-dashboard.php:164
+#: admin/stickyelements-dashboard.php:467
+#: mystickyelements-deactivate-form.php:150
 msgid "Cancel"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:144
+#: admin/stickyelements-dashboard.php:150
 msgid "Delete anyway"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:151
+#: admin/stickyelements-dashboard.php:157
 msgid "Rename widget"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:159
+#: admin/stickyelements-dashboard.php:165
 msgid "Rename"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:193
+#: admin/stickyelements-dashboard.php:209
 msgid "Visitor"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:232
+#: admin/stickyelements-dashboard.php:247
 msgid "Documentation"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:236
+#: admin/stickyelements-dashboard.php:251
 msgid "How to use MyStickyElements like a pro?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:237
+#: admin/stickyelements-dashboard.php:252
 msgid "How do I change or translate My Sticky Elements placeholders?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:238
+#: admin/stickyelements-dashboard.php:253
 msgid "How do I send my contact form leads to email?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:239
+#: admin/stickyelements-dashboard.php:254
 msgid "How do I create a custom link or JavaScript channel?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:240
+#: admin/stickyelements-dashboard.php:255
 msgid "How do I create a custom shortcode/HTML channel to your widget?"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:244
+#: admin/stickyelements-dashboard.php:259
 msgid "Explore all docs"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:254
+#: admin/stickyelements-dashboard.php:269
 msgid "Recent Form Leads"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:272
+#: admin/stickyelements-dashboard.php:287
 msgid "View all leads"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:282
+#: admin/stickyelements-dashboard.php:297
 msgid "You're all caught up."
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:282
+#: admin/stickyelements-dashboard.php:297
 msgid "When you receive a new lead, it'll show up here."
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:292
+#: admin/stickyelements-dashboard.php:307
 msgid "Integration"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:300
+#: admin/stickyelements-dashboard.php:315
 msgid "Mailchimp"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:301
+#: admin/stickyelements-dashboard.php:316
 msgid "Sync your leads automatically to your Mailchimp list"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:305
 #: admin/stickyelements-dashboard.php:320
-#: mystickyelements-admin-integration.php:40
-#: mystickyelements-admin-integration.php:58
+#: admin/stickyelements-dashboard.php:335
+#: mystickyelements-admin-integration.php:47
+#: mystickyelements-admin-integration.php:65
 msgid "Connect"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:315
+#: admin/stickyelements-dashboard.php:330
 msgid "Mailpoet"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:316
+#: admin/stickyelements-dashboard.php:331
 msgid "Sync your leads automatically to your Mailpoet list"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:337
+#: admin/stickyelements-dashboard.php:352
 msgid "Chatway"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:347
+#: admin/stickyelements-dashboard.php:362
 msgid "Add Live Chat & AI Chatbot to Your Website"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:350
+#: admin/stickyelements-dashboard.php:365
 msgid ""
 "Use Chatway’s live chat and AI support agent to answer questions instantly, "
 "automate conversations, and support your visitors 24/7."
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:354
+#: admin/stickyelements-dashboard.php:369
 msgid "Add A Live Chat Widget"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:372 mystickyelements-admin.php:798
+#: admin/stickyelements-dashboard.php:387 class-mse-admin.php:850
 msgid "Welcome to My Sticky Elements"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:377
+#: admin/stickyelements-dashboard.php:392
 msgid ""
 "Add different elements like forms, chat icons, social media icon channels, "
 "custom fields, and combine them together into 1 element"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:378
+#: admin/stickyelements-dashboard.php:393
 msgid "Customize your form, chat, and social icons as you see fit"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:379
+#: admin/stickyelements-dashboard.php:394
 msgid ""
 "Configure triggers & targeting rules for the behavior of the widget. "
 "Explore advanced settings for fine tuning even the smallest detail"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:395
+#: admin/stickyelements-dashboard.php:410
 msgid "Widget Successfully Exported! 🎉"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:401
+#: admin/stickyelements-dashboard.php:419
+#. translators: 1: Opening emphasis tag. 2: Closing emphasis tag.
 msgid ""
-"Use the %sImport Widget%s button on the left side of the Create a New "
+"Use the %1$sImport Widget%2$s button on the left side of the Create a New "
 "Widget button to import a widget file."
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:404
+#: admin/stickyelements-dashboard.php:424
 msgid "Got it"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:422
+#: admin/stickyelements-dashboard.php:442
 msgid "Drag and Drop the JSON file"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:424
+#: admin/stickyelements-dashboard.php:444
 msgid "Or"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:425
+#: admin/stickyelements-dashboard.php:445
 msgid "Select File"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:430
+#: admin/stickyelements-dashboard.php:450
 msgid "Learn more about exporting widgets"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:437
+#: admin/stickyelements-dashboard.php:457
 msgid "Widget name"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:438
+#: admin/stickyelements-dashboard.php:458
 msgid "copy-of-widget-name"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:439
+#: admin/stickyelements-dashboard.php:459
 msgid "Import widget successfully."
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:443
+#: admin/stickyelements-dashboard.php:463
 msgid "⚠️ Invalid File"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:448
+#: admin/stickyelements-dashboard.php:468
 msgid "Import"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:449
+#: admin/stickyelements-dashboard.php:469
 msgid "Retry"
 msgstr ""
 
-#: admin/stickyelements-dashboard.php:450
+#: admin/stickyelements-dashboard.php:470
 msgid "Create New Widget"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:26
+#: admin/stickyelements-review-popup.php:33
 msgid "Seems like My Sticky Elements is bringing you value 🥳"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:27
+#: admin/stickyelements-review-popup.php:34
 msgid ""
-"Can you please show us some love and rate %s My Sticky Elements %s? It'll "
-"really help us spread the word "
+"Can you please show us some love and rate %1$s My Sticky Elements %2$s? "
+"It'll really help us spread the word "
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:32
 #: admin/stickyelements-review-popup.php:39
+#: admin/stickyelements-review-popup.php:46
 msgid "rating"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:35
+#: admin/stickyelements-review-popup.php:42
 msgid "Share Your Experience"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:41
+#: admin/stickyelements-review-popup.php:48
 msgid "Review (optional)"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:42
+#: admin/stickyelements-review-popup.php:49
 msgid "Please write your review here"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:45
-#: admin/stickyelements-review-popup.php:59 class-review-box.php:527
+#: admin/stickyelements-review-popup.php:52
+#: admin/stickyelements-review-popup.php:66
+#: class-sticky-elements-review-box.php:529
 msgid "Submit"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:49
+#: admin/stickyelements-review-popup.php:56
 msgid "Would you like to be reminded in the future?"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:51
+#: admin/stickyelements-review-popup.php:58
 msgid "Remind me after"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:53
+#: admin/stickyelements-review-popup.php:60
 msgid "7 Days"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:54
+#: admin/stickyelements-review-popup.php:61
 msgid "14 Days"
 msgstr ""
 
-#: admin/stickyelements-review-popup.php:55
+#: admin/stickyelements-review-popup.php:62
 msgid "Don't remind me"
 msgstr ""
 
-#: admin/stickyelements-settings.php:23
+#: admin/stickyelements-settings.php:30
 msgid "1. Contact Form"
 msgstr ""
 
-#: admin/stickyelements-settings.php:26
+#: admin/stickyelements-settings.php:33
 msgid "Select Channels"
 msgstr ""
 
-#: admin/stickyelements-settings.php:28
+#: admin/stickyelements-settings.php:35
 msgid "2. Select Channels"
 msgstr ""
 
-#: admin/stickyelements-settings.php:31
+#: admin/stickyelements-settings.php:38
 msgid "Triggers and Targeting"
 msgstr ""
 
-#: admin/stickyelements-settings.php:33
+#: admin/stickyelements-settings.php:40
 msgid "3. Triggers and Targeting"
 msgstr ""
 
-#: admin/stickyelements-settings.php:38
+#: admin/stickyelements-settings.php:45
 msgid "4. Add Live Chat"
 msgstr ""
 
-#: admin/stickyelements-settings.php:64
+#: admin/stickyelements-settings.php:71
 msgid "Back"
 msgstr ""
 
-#: admin/stickyelements-settings.php:69
+#: admin/stickyelements-settings.php:76
 msgid "Next"
 msgstr ""
 
-#: admin/stickyelements-settings.php:85
+#: admin/stickyelements-settings.php:92
 msgid "Save Widget"
 msgstr ""
 
-#: admin/stickyelements-settings.php:97
+#: admin/stickyelements-settings.php:104
 msgid "Save & View Dashboard"
 msgstr ""
 
-#: admin/stickyelements-settings.php:128
+#: admin/stickyelements-settings.php:110
+msgid "My Sticky Elements Settings"
+msgstr ""
+
+#: admin/stickyelements-settings.php:137
 msgid ""
 "You're about to turn off loading Google fonts from Google server. By "
 "turning it off, fonts will not be loaded by default and you have to "
 "manually load them to use properly. Are you sure?"
 msgstr ""
 
-#: admin/stickyelements-settings.php:144
+#: admin/stickyelements-settings.php:153
 msgid "Missing link"
 msgstr ""
 
-#: admin/stickyelements-settings.php:153
+#: admin/stickyelements-settings.php:162
 msgid "I'll do it later"
 msgstr ""
 
-#: admin/stickyelements-settings.php:156
+#: admin/stickyelements-settings.php:165
 msgid "Ok"
 msgstr ""
 
-#: class-email-signup.php:63
-msgid "Join the list 40,000+ users trust"
+#: class-mse-admin.php:84
+msgid "Upgrade now to enjoy awesome Pro features!"
 msgstr ""
 
-#: class-email-signup.php:64
-msgid "40,000+"
+#: class-mse-admin.php:109
+msgid "Upgrade"
 msgstr ""
 
-#: class-email-signup.php:65
-msgid "4.9/5 Rating"
+#: class-mse-admin.php:189
+msgid ""
+"Please remove the JavaScript from the channels or ask the website's "
+"administrator to give you access to add JavaScript."
 msgstr ""
 
-#: class-email-signup.php:66
-msgid "Based on 500+ Reviews"
+#: class-mse-admin.php:190
+msgid "Remove"
 msgstr ""
 
-#: class-help.php:118 class-help.php:123 mystickyelements-admin.php:1277
+#: class-mse-admin.php:430 class-mse-admin.php:433 class-mse-admin.php:882
+#: class-mse-admin.php:951 class-mse-help.php:62 class-mse-help.php:79
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: class-mse-admin.php:506
+msgid "Your widgets could not be saved. Please go back and try again."
+msgstr ""
+
+#: class-mse-admin.php:857 mystickyelements-popup.php:11
+msgid ""
+"Select your contact form fields, chat, and social channels. Need help? "
+"Visit our "
+msgstr ""
+
+#: class-mse-admin.php:857 mystickyelements-popup.php:11
+msgid "Help Center"
+msgstr ""
+
+#: class-mse-admin.php:857 mystickyelements-popup.php:11
+msgid " and check the video."
+msgstr ""
+
+#: class-mse-admin.php:877
+msgid "Congratulations 🎉"
+msgstr ""
+
+#: class-mse-admin.php:878
+msgid ""
+"You just got your first My Sticky Elements lead. Click on the Show Me "
+"button to display your contact form leads"
+msgstr ""
+
+#: class-mse-admin.php:882
+#. translators: %s: Upgrade link.
+msgid ""
+"%s to get leads on your email with more customization and awesome features "
+"🚀"
+msgstr ""
+
+#: class-mse-admin.php:923
+msgid "Icons' text isn't supported in this template"
+msgstr ""
+
+#: class-mse-admin.php:924
+msgid ""
+"The selected template doesn't support icons'text, please change to the "
+"Default templates. Would you like to publish it anyway?"
+msgstr ""
+
+#: class-mse-admin.php:942
+msgid "Congratulations! 🎉"
+msgstr ""
+
+#: class-mse-admin.php:943
+msgid "Your first widget is now up and running on your website!"
+msgstr ""
+
+#: class-mse-admin.php:945
+msgid "Upgrade to pro today"
+msgstr ""
+
+#: class-mse-admin.php:946
+msgid "🛠️ Show unlimited social icon such as Whatsapp,twitter,phone and so on"
+msgstr ""
+
+#: class-mse-admin.php:947
+msgid "📱Create multiple widgets for different devices, pages and languages."
+msgstr ""
+
+#: class-mse-admin.php:948
+msgid "📈 Unlock analytics about each channel usage and different widgets "
+msgstr ""
+
+#: class-mse-admin.php:949
+msgid ""
+"📩 Get contact form leads to Your email and integrate with MailChimp and "
+"MailPoet"
+msgstr ""
+
+#: class-mse-admin.php:1069
+msgid "You are not allowed to perform this action."
+msgstr ""
+
+#: class-mse-admin.php:1132
+#. translators: %s: Required form field.
+msgid "%s is required"
+msgstr ""
+
+#: class-mse-admin.php:1137
+msgid "Please enter your message"
+msgstr ""
+
+#: class-mse-admin.php:1347 class-mse-help.php:132 class-mse-help.php:137
 msgid "Your request is not valid"
 msgstr ""
 
-#: class-review-box.php:462
+#: class-mse-front.php:546
+msgid "*"
+msgstr ""
+
+#: class-mse-front.php:1080 class-mse-front.php:1331
+msgid "Something went wrong. Please contact site administrator"
+msgstr ""
+
+#: class-mse-front.php:1244
+msgid "Please try submitting the form again in a moment."
+msgstr ""
+
+#: class-mse-front.php:1247
+msgid "You have already submitted this form using these details."
+msgstr ""
+
+#: class-mse-front.php:1250
+msgid "This mobile number has already been used to submit the form."
+msgstr ""
+
+#: class-mse-front.php:1253
+msgid "This email address has already been used to submit the form."
+msgstr ""
+
+#: class-mse-front.php:1319
+msgid "Your request is submitted successfully"
+msgstr ""
+
+#: class-mse-front.php:1356
+msgid "Your message could not be saved. Please try again."
+msgstr ""
+
+#: class-mse-front.php:1374
+msgid "Your message was sent successfully"
+msgstr ""
+
+#: class-mse-help.php:57 class-mse-help.php:84
+msgid "Get Support"
+msgstr ""
+
+#: class-mse-help.php:67
+msgid "Recommended Plugins"
+msgstr ""
+
+#: class-mse-legacy-settings.php:132
+msgid "myStickylements Settings"
+msgstr ""
+
+#: class-mse-legacy-settings.php:263 class-mse-legacy-settings.php:296
+#: class-mse-legacy-settings.php:374 class-mse-legacy-settings.php:454
+#: class-mse-legacy-settings.php:533 class-mse-legacy-settings.php:612
+#: class-mse-legacy-settings.php:692 class-mse-legacy-settings.php:772
+#: class-mse-legacy-settings.php:852 class-mse-legacy-settings.php:932
+#: class-mse-legacy-settings.php:1012
+msgid "myStickyElements Options"
+msgstr ""
+
+#: class-mse-legacy-settings.php:270
+msgid "Disable at Small Screen Sizes"
+msgstr ""
+
+#: class-mse-legacy-settings.php:278
+msgid "Change on Event"
+msgstr ""
+
+#: class-mse-legacy-settings.php:286
+msgid "CSS style"
+msgstr ""
+
+#: class-mse-legacy-settings.php:302 class-mse-legacy-settings.php:380
+#: class-mse-legacy-settings.php:460 class-mse-legacy-settings.php:539
+#: class-mse-legacy-settings.php:618 class-mse-legacy-settings.php:698
+#: class-mse-legacy-settings.php:778 class-mse-legacy-settings.php:858
+#: class-mse-legacy-settings.php:938 class-mse-legacy-settings.php:1018
+msgid "Enable Element"
+msgstr ""
+
+#: class-mse-legacy-settings.php:309 class-mse-legacy-settings.php:388
+#: class-mse-legacy-settings.php:467 class-mse-legacy-settings.php:546
+#: class-mse-legacy-settings.php:626 class-mse-legacy-settings.php:706
+#: class-mse-legacy-settings.php:786 class-mse-legacy-settings.php:866
+#: class-mse-legacy-settings.php:946 class-mse-legacy-settings.php:1026
+msgid "Horizontal Position"
+msgstr ""
+
+#: class-mse-legacy-settings.php:316 class-mse-legacy-settings.php:395
+#: class-mse-legacy-settings.php:474 class-mse-legacy-settings.php:553
+#: class-mse-legacy-settings.php:633 class-mse-legacy-settings.php:713
+#: class-mse-legacy-settings.php:793 class-mse-legacy-settings.php:873
+#: class-mse-legacy-settings.php:953 class-mse-legacy-settings.php:1033
+msgid "Vertical Position"
+msgstr ""
+
+#: class-mse-legacy-settings.php:323 class-mse-legacy-settings.php:402
+#: class-mse-legacy-settings.php:481 class-mse-legacy-settings.php:560
+#: class-mse-legacy-settings.php:640 class-mse-legacy-settings.php:720
+#: class-mse-legacy-settings.php:800 class-mse-legacy-settings.php:880
+#: class-mse-legacy-settings.php:960 class-mse-legacy-settings.php:1040
+msgid "Icon bg Color"
+msgstr ""
+
+#: class-mse-legacy-settings.php:330 class-mse-legacy-settings.php:409
+#: class-mse-legacy-settings.php:488 class-mse-legacy-settings.php:567
+#: class-mse-legacy-settings.php:647 class-mse-legacy-settings.php:727
+#: class-mse-legacy-settings.php:807 class-mse-legacy-settings.php:887
+#: class-mse-legacy-settings.php:967 class-mse-legacy-settings.php:1047
+msgid "Icon bg Image"
+msgstr ""
+
+#: class-mse-legacy-settings.php:337 class-mse-legacy-settings.php:416
+#: class-mse-legacy-settings.php:495 class-mse-legacy-settings.php:574
+#: class-mse-legacy-settings.php:654 class-mse-legacy-settings.php:734
+#: class-mse-legacy-settings.php:814 class-mse-legacy-settings.php:894
+#: class-mse-legacy-settings.php:974 class-mse-legacy-settings.php:1054
+msgid "Content bg Color"
+msgstr ""
+
+#: class-mse-legacy-settings.php:344 class-mse-legacy-settings.php:423
+#: class-mse-legacy-settings.php:502 class-mse-legacy-settings.php:581
+#: class-mse-legacy-settings.php:661 class-mse-legacy-settings.php:741
+#: class-mse-legacy-settings.php:821 class-mse-legacy-settings.php:901
+#: class-mse-legacy-settings.php:981 class-mse-legacy-settings.php:1061
+msgid "Content Text Color"
+msgstr ""
+
+#: class-mse-legacy-settings.php:351 class-mse-legacy-settings.php:430
+#: class-mse-legacy-settings.php:509 class-mse-legacy-settings.php:588
+#: class-mse-legacy-settings.php:668 class-mse-legacy-settings.php:748
+#: class-mse-legacy-settings.php:828 class-mse-legacy-settings.php:908
+#: class-mse-legacy-settings.php:988 class-mse-legacy-settings.php:1068
+msgid "Content Width"
+msgstr ""
+
+#: class-mse-legacy-settings.php:358 class-mse-legacy-settings.php:437
+#: class-mse-legacy-settings.php:516 class-mse-legacy-settings.php:595
+#: class-mse-legacy-settings.php:675 class-mse-legacy-settings.php:755
+#: class-mse-legacy-settings.php:835 class-mse-legacy-settings.php:915
+#: class-mse-legacy-settings.php:995 class-mse-legacy-settings.php:1075
+msgid "Content Padding"
+msgstr ""
+
+#: class-mse-legacy-settings.php:365 class-mse-legacy-settings.php:444
+#: class-mse-legacy-settings.php:523 class-mse-legacy-settings.php:602
+#: class-mse-legacy-settings.php:682 class-mse-legacy-settings.php:762
+#: class-mse-legacy-settings.php:842 class-mse-legacy-settings.php:922
+#: class-mse-legacy-settings.php:1002 class-mse-legacy-settings.php:1082
+msgid "Content"
+msgstr ""
+
+#: class-mse-legacy-settings.php:1221
+msgid "Add sticky elements to your blog."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1228
+msgid "less than "
+msgstr ""
+
+#: class-mse-legacy-settings.php:1228
+msgid "px width, 0 to disable."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1245 class-mse-legacy-settings.php:1252
+#: class-mse-legacy-settings.php:1259
+msgid "click"
+msgstr ""
+
+#: class-mse-legacy-settings.php:1246 class-mse-legacy-settings.php:1253
+#: class-mse-legacy-settings.php:1260
+msgid "hover"
+msgstr ""
+
+#: class-mse-legacy-settings.php:1272
+msgid "Add/Edit css to manage advanced elements style."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1284
+msgid "Element 1 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1445
+msgid "Element 2 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1600
+msgid "Element 3 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1757
+msgid "Element 4 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:1913
+msgid "Element 5 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:2070
+msgid "Element 6 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:2225
+msgid "Element 7 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:2380
+msgid "Element 8 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:2537
+msgid "Element 9 Settings."
+msgstr ""
+
+#: class-mse-legacy-settings.php:2693
+msgid "Element 10 Settings."
+msgstr ""
+
+#: class-mse-signup-class.php:70
+msgid "Join the list 40,000+ users trust"
+msgstr ""
+
+#: class-mse-signup-class.php:71
+msgid "40,000+"
+msgstr ""
+
+#: class-mse-signup-class.php:72
+msgid "4.9/5 Rating"
+msgstr ""
+
+#: class-mse-signup-class.php:73
+msgid "Based on 500+ Reviews"
+msgstr ""
+
+#: class-sticky-elements-review-box.php:464
 msgid "Your"
 msgstr ""
 
-#: class-review-box.php:462
+#: class-sticky-elements-review-box.php:464
 msgid "feedback"
 msgstr ""
 
-#: class-review-box.php:462
+#: class-sticky-elements-review-box.php:464
 msgid "matters, please leave a review"
 msgstr ""
 
-#: class-review-box.php:469
+#: class-sticky-elements-review-box.php:471
 msgid ""
-"Hi there, it seems like %s is bringing you some value, and that's pretty "
-"awesome! Can you please show us some love and rate %s on WordPress? It'll "
+"Hi there, it seems like %1$s is bringing you some value, and that's pretty "
+"awesome! Can you please show us some love and rate %2$s on WordPress? It'll "
 "only take 2 minutes of your time, and will really help us spread the word"
 msgstr ""
 
-#: class-review-box.php:473
+#: class-sticky-elements-review-box.php:475
 msgid "Gal Dubinski"
 msgstr ""
 
-#: class-review-box.php:474
+#: class-sticky-elements-review-box.php:476
 msgid "Co-founder"
 msgstr ""
 
-#: class-review-box.php:480
+#: class-sticky-elements-review-box.php:482
 msgid "Please rate us:"
 msgstr ""
 
-#: class-review-box.php:494
+#: class-sticky-elements-review-box.php:496
 msgid "You are awesome "
 msgstr ""
 
-#: class-review-box.php:495
+#: class-sticky-elements-review-box.php:497
 msgid "Thanks for your support, we really appreciate it!"
 msgstr ""
 
-#: class-review-box.php:496
+#: class-sticky-elements-review-box.php:498
 msgid "Premio team "
 msgstr ""
 
-#: class-review-box.php:508
+#: class-sticky-elements-review-box.php:510
 msgid "Would you like us to remind you about this later?"
 msgstr ""
 
-#: class-review-box.php:512
+#: class-sticky-elements-review-box.php:514
 msgid "Remind me in 3 days "
 msgstr ""
 
-#: class-review-box.php:513
+#: class-sticky-elements-review-box.php:515
 msgid "Remind me in 10 days "
 msgstr ""
 
-#: class-review-box.php:514
+#: class-sticky-elements-review-box.php:516
 msgid "Don't remind me about this "
 msgstr ""
 
-#: mystickyelements-admin-integration.php:26
+#: mystickyelements-admin-integration.php:33
 msgid ""
 "Upgrade to Pro and connect your My Sticky Elements form to the following "
 "platforms to automatically receive leads"
@@ -2060,613 +2422,338 @@ msgid ""
 "<strong>click-through rate</strong>"
 msgstr ""
 
-#: mystickyelements-admin.php:68
-msgid "Upgrade now to enjoy awesome Pro features!"
-msgstr ""
-
-#: mystickyelements-admin.php:89
-msgid "Upgrade"
-msgstr ""
-
-#: mystickyelements-admin.php:159
-msgid ""
-"Please remove the JavaScript from the channels or ask the website's "
-"administrator to give you access to add JavaScript."
-msgstr ""
-
-#: mystickyelements-admin.php:160
-msgid "Remove"
-msgstr ""
-
-#: mystickyelements-admin.php:805 mystickyelements-popup.php:2
-msgid ""
-"Select your contact form fields, chat, and social channels. Need help? "
-"Visit our "
-msgstr ""
-
-#: mystickyelements-admin.php:805 mystickyelements-popup.php:2
-msgid "Help Center"
-msgstr ""
-
-#: mystickyelements-admin.php:805 mystickyelements-popup.php:2
-msgid " and check the video."
-msgstr ""
-
-#: mystickyelements-admin.php:827
-msgid "Congratulations 🎉"
-msgstr ""
-
-#: mystickyelements-admin.php:828
-msgid ""
-"You just got your first My Sticky Elements lead. Click on the Show Me "
-"button to display your contact form leads"
-msgstr ""
-
-#: mystickyelements-admin.php:868
-msgid "Icons' text isn't supported in this template"
-msgstr ""
-
-#: mystickyelements-admin.php:869
-msgid ""
-"The selected template doesn't support icons'text, please change to the "
-"Default templates. Would you like to publish it anyway?"
-msgstr ""
-
-#: mystickyelements-admin.php:885
-msgid "Congratulations! 🎉"
-msgstr ""
-
-#: mystickyelements-admin.php:886
-msgid "Your first widget is now up and running on your website!"
-msgstr ""
-
-#: mystickyelements-admin.php:888
-msgid "Upgrade to pro today"
-msgstr ""
-
-#: mystickyelements-admin.php:889
-msgid "🛠️ Show unlimited social icon such as Whatsapp,twitter,phone and so on"
-msgstr ""
-
-#: mystickyelements-admin.php:890
-msgid "📱Create multiple widgets for different devices, pages and languages."
-msgstr ""
-
-#: mystickyelements-admin.php:891
-msgid "📈 Unlock analytics about each channel usage and different widgets "
-msgstr ""
-
-#: mystickyelements-admin.php:892
-msgid ""
-"📩 Get contact form leads to Your email and integrate with MailChimp and "
-"MailPoet"
-msgstr ""
-
-#: mystickyelements-admin.php:894 mystickyelements.php:3652
-msgid "Upgrade to Pro"
-msgstr ""
-
-#: mystickyelements-admin.php:1002
-msgid "You are not allowed to perform this action."
-msgstr ""
-
-#: mystickyelements-admin.php:1056
-msgid "%s is required"
-msgstr ""
-
-#: mystickyelements-admin.php:1061
-msgid "Please enter your message"
-msgstr ""
-
-#: mystickyelements-deactivate-form.php:122
+#: mystickyelements-deactivate-form.php:131
 msgid "Quick feedback about My Sticky Elements"
 msgstr ""
 
-#: mystickyelements-deactivate-form.php:125
+#: mystickyelements-deactivate-form.php:134
 msgid ""
 "Your feedback will help us improve the product, please tell us why did you "
 "decide to deactivate My Sticky Elements :)"
 msgstr ""
 
-#: mystickyelements-deactivate-form.php:127
+#: mystickyelements-deactivate-form.php:136
 msgid "Email address"
 msgstr ""
 
-#: mystickyelements-deactivate-form.php:130
+#: mystickyelements-deactivate-form.php:139
 msgid "Your comment"
 msgstr ""
 
-#: mystickyelements-deactivate-form.php:135
+#: mystickyelements-deactivate-form.php:144
 msgid "Anonymous feedback"
 msgstr ""
 
-#: mystickyelements-front.php:398 mystickyelements-front.php:416
-#: mystickyelements-front.php:435 mystickyelements-front.php:452
-#: mystickyelements-front.php:465
-msgid "*"
-msgstr ""
-
-#: mystickyelements-front.php:960 mystickyelements-front.php:1099
-msgid "Something went wrong. Please contact site administrator"
-msgstr ""
-
-#: mystickyelements-front.php:1095
-msgid "Your request is submitted successfully"
-msgstr ""
-
-#: mystickyelements-front.php:1116
-msgid "Your message was sent successfully"
-msgstr ""
-
-#: mystickyelements-popup.php:1
+#: mystickyelements-popup.php:10
 msgid "Welcome to My Sticky Elements &#127881;"
 msgstr ""
 
-#: mystickyelements-widget.php:5
+#: mystickyelements-widget.php:14
 msgid ""
 "Create a new My Sticky Elements widgets for your website. What can you use "
 "it for?"
 msgstr ""
 
-#: mystickyelements.php:113
-msgid "myStickylements Settings"
-msgstr ""
-
-#: mystickyelements.php:245 mystickyelements.php:286 mystickyelements.php:364
-#: mystickyelements.php:444 mystickyelements.php:523 mystickyelements.php:602
-#: mystickyelements.php:682 mystickyelements.php:762 mystickyelements.php:842
-#: mystickyelements.php:922 mystickyelements.php:1002
-msgid "myStickyElements Options"
-msgstr ""
-
-#: mystickyelements.php:252
-msgid "Disable at Small Screen Sizes"
-msgstr ""
-
-#: mystickyelements.php:268
-msgid "Change on Event"
-msgstr ""
-
-#: mystickyelements.php:276
-msgid "CSS style"
-msgstr ""
-
-#: mystickyelements.php:292 mystickyelements.php:370 mystickyelements.php:450
-#: mystickyelements.php:529 mystickyelements.php:608 mystickyelements.php:688
-#: mystickyelements.php:768 mystickyelements.php:848 mystickyelements.php:928
-#: mystickyelements.php:1008
-msgid "Enable Element"
-msgstr ""
-
-#: mystickyelements.php:299 mystickyelements.php:378 mystickyelements.php:457
-#: mystickyelements.php:536 mystickyelements.php:616 mystickyelements.php:696
-#: mystickyelements.php:776 mystickyelements.php:856 mystickyelements.php:936
-#: mystickyelements.php:1016
-msgid "Horizontal Position"
-msgstr ""
-
-#: mystickyelements.php:306 mystickyelements.php:385 mystickyelements.php:464
-#: mystickyelements.php:543 mystickyelements.php:623 mystickyelements.php:703
-#: mystickyelements.php:783 mystickyelements.php:863 mystickyelements.php:943
-#: mystickyelements.php:1023
-msgid "Vertical Position"
-msgstr ""
-
-#: mystickyelements.php:313 mystickyelements.php:392 mystickyelements.php:471
-#: mystickyelements.php:550 mystickyelements.php:630 mystickyelements.php:710
-#: mystickyelements.php:790 mystickyelements.php:870 mystickyelements.php:950
-#: mystickyelements.php:1030
-msgid "Icon bg Color"
-msgstr ""
-
-#: mystickyelements.php:320 mystickyelements.php:399 mystickyelements.php:478
-#: mystickyelements.php:557 mystickyelements.php:637 mystickyelements.php:717
-#: mystickyelements.php:797 mystickyelements.php:877 mystickyelements.php:957
-#: mystickyelements.php:1037
-msgid "Icon bg Image"
-msgstr ""
-
-#: mystickyelements.php:327 mystickyelements.php:406 mystickyelements.php:485
-#: mystickyelements.php:564 mystickyelements.php:644 mystickyelements.php:724
-#: mystickyelements.php:804 mystickyelements.php:884 mystickyelements.php:964
-#: mystickyelements.php:1044
-msgid "Content bg Color"
-msgstr ""
-
-#: mystickyelements.php:334 mystickyelements.php:413 mystickyelements.php:492
-#: mystickyelements.php:571 mystickyelements.php:651 mystickyelements.php:731
-#: mystickyelements.php:811 mystickyelements.php:891 mystickyelements.php:971
-#: mystickyelements.php:1051
-msgid "Content Text Color"
-msgstr ""
-
-#: mystickyelements.php:341 mystickyelements.php:420 mystickyelements.php:499
-#: mystickyelements.php:578 mystickyelements.php:658 mystickyelements.php:738
-#: mystickyelements.php:818 mystickyelements.php:898 mystickyelements.php:978
-#: mystickyelements.php:1058
-msgid "Content Width"
-msgstr ""
-
-#: mystickyelements.php:348 mystickyelements.php:427 mystickyelements.php:506
-#: mystickyelements.php:585 mystickyelements.php:665 mystickyelements.php:745
-#: mystickyelements.php:825 mystickyelements.php:905 mystickyelements.php:985
-#: mystickyelements.php:1065
-msgid "Content Padding"
-msgstr ""
-
-#: mystickyelements.php:355 mystickyelements.php:434 mystickyelements.php:513
-#: mystickyelements.php:592 mystickyelements.php:672 mystickyelements.php:752
-#: mystickyelements.php:832 mystickyelements.php:912 mystickyelements.php:992
-#: mystickyelements.php:1072
-msgid "Content"
-msgstr ""
-
-#: mystickyelements.php:1210
-msgid "Add sticky elements to your blog."
-msgstr ""
-
-#: mystickyelements.php:1220
-msgid "less than "
-msgstr ""
-
-#: mystickyelements.php:1220
-msgid "px width, 0 to disable."
-msgstr ""
-
-#: mystickyelements.php:1242 mystickyelements.php:1249
-#: mystickyelements.php:1256
-msgid "click"
-msgstr ""
-
-#: mystickyelements.php:1243 mystickyelements.php:1250
-#: mystickyelements.php:1257
-msgid "hover"
-msgstr ""
-
-#: mystickyelements.php:1267
-msgid "Add/Edit css to manage advanced elements style."
-msgstr ""
-
-#: mystickyelements.php:1279
-msgid "Element 1 Settings."
-msgstr ""
-
-#: mystickyelements.php:1421
-msgid "Element 2 Settings."
-msgstr ""
-
-#: mystickyelements.php:1558
-msgid "Element 3 Settings."
-msgstr ""
-
-#: mystickyelements.php:1697
-msgid "Element 4 Settings."
-msgstr ""
-
-#: mystickyelements.php:1835
-msgid "Element 5 Settings."
-msgstr ""
-
-#: mystickyelements.php:1974
-msgid "Element 6 Settings."
-msgstr ""
-
-#: mystickyelements.php:2111
-msgid "Element 7 Settings."
-msgstr ""
-
-#: mystickyelements.php:2248
-msgid "Element 8 Settings."
-msgstr ""
-
-#: mystickyelements.php:2387
-msgid "Element 9 Settings."
-msgstr ""
-
-#: mystickyelements.php:2525
-msgid "Element 10 Settings."
-msgstr ""
-
-#: mystickyelements.php:3614
+#: mystickyelements.php:1027
 msgid "Move to the new version"
 msgstr ""
 
-#: recommended-plugins.php:179
+#: recommended-plugins.php:180
 msgid "Try out our recommended plugins"
 msgstr ""
 
-#: recommended-plugins.php:180
+#: recommended-plugins.php:181
 msgid "Hide From Menu"
 msgstr ""
 
-#: recommended-plugins.php:495
+#: recommended-plugins.php:496
 msgid ""
 "If you hide the recommended plugins page from your menu, it won't appear "
 "there again. Are you sure you'd like to do it?"
 msgstr ""
 
-#: upgrade-to-pro.php:32
+#: upgrade-to-pro.php:39
 msgid "1 Year"
 msgstr ""
 
-#: upgrade-to-pro.php:33
+#: upgrade-to-pro.php:40
 msgid "Billed Yearly"
 msgstr ""
 
-#: upgrade-to-pro.php:34
+#: upgrade-to-pro.php:41
 msgid "/Year"
 msgstr ""
 
-#: upgrade-to-pro.php:39
+#: upgrade-to-pro.php:46
 msgid "Less than $4.9/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:41 upgrade-to-pro.php:79 upgrade-to-pro.php:117
+#: upgrade-to-pro.php:48 upgrade-to-pro.php:90 upgrade-to-pro.php:132
 msgid "1 Website"
 msgstr ""
 
-#: upgrade-to-pro.php:44
+#: upgrade-to-pro.php:52
 msgid "Save $166"
 msgstr ""
 
-#: upgrade-to-pro.php:45
+#: upgrade-to-pro.php:53
 msgid "Less than $10.8/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:47 upgrade-to-pro.php:85 upgrade-to-pro.php:123
+#: upgrade-to-pro.php:55 upgrade-to-pro.php:97 upgrade-to-pro.php:139
 msgid "5 Websites"
 msgstr ""
 
-#: upgrade-to-pro.php:50
+#: upgrade-to-pro.php:59
 msgid "Save $2,740"
 msgstr ""
 
-#: upgrade-to-pro.php:51
+#: upgrade-to-pro.php:60
 msgid "Less than $17.4/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:53 upgrade-to-pro.php:91 upgrade-to-pro.php:129
+#: upgrade-to-pro.php:62 upgrade-to-pro.php:104 upgrade-to-pro.php:146
 msgid "50 Websites"
 msgstr ""
 
-#: upgrade-to-pro.php:56 upgrade-to-pro.php:62 upgrade-to-pro.php:94
-#: upgrade-to-pro.php:100 upgrade-to-pro.php:132 upgrade-to-pro.php:138
+#: upgrade-to-pro.php:66 upgrade-to-pro.php:73 upgrade-to-pro.php:108
+#: upgrade-to-pro.php:115 upgrade-to-pro.php:150 upgrade-to-pro.php:157
 msgid "Save >95%"
 msgstr ""
 
-#: upgrade-to-pro.php:57
+#: upgrade-to-pro.php:67
 msgid "Less than $34.9/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:59 upgrade-to-pro.php:97 upgrade-to-pro.php:135
+#: upgrade-to-pro.php:69 upgrade-to-pro.php:111 upgrade-to-pro.php:153
 msgid "500 Websites"
 msgstr ""
 
-#: upgrade-to-pro.php:63
+#: upgrade-to-pro.php:74
 msgid "Less than $47.4/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:65 upgrade-to-pro.php:103 upgrade-to-pro.php:141
+#: upgrade-to-pro.php:76 upgrade-to-pro.php:118 upgrade-to-pro.php:160
 msgid "1000 Websites"
 msgstr ""
 
-#: upgrade-to-pro.php:70
+#: upgrade-to-pro.php:81
 msgid "2 Year"
 msgstr ""
 
-#: upgrade-to-pro.php:71
+#: upgrade-to-pro.php:82
 msgid "Billed Yearly after 2 Years"
 msgstr ""
 
-#: upgrade-to-pro.php:72
+#: upgrade-to-pro.php:83
 msgid "/2 Years"
 msgstr ""
 
-#: upgrade-to-pro.php:76
+#: upgrade-to-pro.php:87
 msgid "Save $29"
 msgstr ""
 
-#: upgrade-to-pro.php:77
+#: upgrade-to-pro.php:88
 msgid "Less than $3.7/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:82
+#: upgrade-to-pro.php:94
 msgid "Save $391"
 msgstr ""
 
-#: upgrade-to-pro.php:83
+#: upgrade-to-pro.php:95
 msgid "Less than $8.3/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:88
+#: upgrade-to-pro.php:101
 msgid "Save $5,000+"
 msgstr ""
 
-#: upgrade-to-pro.php:89
+#: upgrade-to-pro.php:102
 msgid "Less than $13.7/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:95
+#: upgrade-to-pro.php:109
 msgid "Less than $25.8/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:101
+#: upgrade-to-pro.php:116
 msgid "Less than $36.2/mo"
 msgstr ""
 
-#: upgrade-to-pro.php:108
+#: upgrade-to-pro.php:123
 msgid "Lifetime"
 msgstr ""
 
-#: upgrade-to-pro.php:109
+#: upgrade-to-pro.php:124
 msgid "For Lifetime"
 msgstr ""
 
-#: upgrade-to-pro.php:110
+#: upgrade-to-pro.php:125
 msgid "/Lifetime"
 msgstr ""
 
-#: upgrade-to-pro.php:114
+#: upgrade-to-pro.php:129
 msgid "Save $126"
 msgstr ""
 
-#: upgrade-to-pro.php:115 upgrade-to-pro.php:121 upgrade-to-pro.php:127
-#: upgrade-to-pro.php:133 upgrade-to-pro.php:139
+#: upgrade-to-pro.php:130 upgrade-to-pro.php:137 upgrade-to-pro.php:144
+#: upgrade-to-pro.php:151 upgrade-to-pro.php:158
 msgid "Lifetime License 🚀"
 msgstr ""
 
-#: upgrade-to-pro.php:120
+#: upgrade-to-pro.php:136
 msgid "Save $1,146"
 msgstr ""
 
-#: upgrade-to-pro.php:126
+#: upgrade-to-pro.php:143
 msgid "Save $10,000+"
 msgstr ""
 
-#: upgrade-to-pro.php:149
+#: upgrade-to-pro.php:168
 msgid "Unlimited channels to choose from"
 msgstr ""
 
-#: upgrade-to-pro.php:150
+#: upgrade-to-pro.php:169
 msgid ""
 "Show unlimited social icons such as WhatsApp, Facebook, Twitter, Phone and "
 "more"
 msgstr ""
 
-#: upgrade-to-pro.php:153
+#: upgrade-to-pro.php:172
 msgid "Custom icons"
 msgstr ""
 
-#: upgrade-to-pro.php:154
+#: upgrade-to-pro.php:173
 msgid "Upload your own icon or choose from the preloaded library"
 msgstr ""
 
-#: upgrade-to-pro.php:157
+#: upgrade-to-pro.php:176
 msgid "Multiple widgets"
 msgstr ""
 
-#: upgrade-to-pro.php:158
+#: upgrade-to-pro.php:177
 msgid ""
 "Create different bars for different pages. Show different icons, form and "
 "language based on page targeting rules"
 msgstr ""
 
-#: upgrade-to-pro.php:161
+#: upgrade-to-pro.php:180
 msgid "Custom contact form fields"
 msgstr ""
 
-#: upgrade-to-pro.php:165
+#: upgrade-to-pro.php:184
 msgid "Contact form integration with MailChimp & MailPoet"
 msgstr ""
 
-#: upgrade-to-pro.php:166
+#: upgrade-to-pro.php:185
 msgid ""
 "Turn on email integration to get leads directly to your MailChimp or "
 "MailPoet lists when customers submit their emails through the contact form"
 msgstr ""
 
-#: upgrade-to-pro.php:169
+#: upgrade-to-pro.php:188
 msgid "Send contact form leads to email"
 msgstr ""
 
-#: upgrade-to-pro.php:170
+#: upgrade-to-pro.php:189
 msgid "You can get the emails from your contact form directy to your email"
 msgstr ""
 
-#: upgrade-to-pro.php:173
+#: upgrade-to-pro.php:192
 msgid "Spam protection with Google reCAPTCHA"
 msgstr ""
 
-#: upgrade-to-pro.php:174
+#: upgrade-to-pro.php:193
 msgid ""
 "Integrate Google's reCAPTCHA (supports both V2 or V3) to restrict spammers "
 "from abusing the contact form"
 msgstr ""
 
-#: upgrade-to-pro.php:177
+#: upgrade-to-pro.php:196
 msgid "Widget Analytics"
 msgstr ""
 
-#: upgrade-to-pro.php:178
+#: upgrade-to-pro.php:197
 msgid ""
 "Unlock analytics data about your social channel usage. Find out how many of "
 "your visitors click on your widgets and chat channels."
 msgstr ""
 
-#: upgrade-to-pro.php:181
+#: upgrade-to-pro.php:200
 msgid "Custom redirection/thank you page after form submission"
 msgstr ""
 
-#: upgrade-to-pro.php:182
+#: upgrade-to-pro.php:201
 msgid ""
 "Redirect your audience to a separate page or show custom messages as your "
 "preference"
 msgstr ""
 
-#: upgrade-to-pro.php:185
+#: upgrade-to-pro.php:204
 msgid "Custom height position"
 msgstr ""
 
-#: upgrade-to-pro.php:186
+#: upgrade-to-pro.php:205
 msgid "Change the height position of the tabs on your website"
 msgstr ""
 
-#: upgrade-to-pro.php:189
+#: upgrade-to-pro.php:208
 msgid "Page targeting"
 msgstr ""
 
-#: upgrade-to-pro.php:193
+#: upgrade-to-pro.php:212
 msgid "Country targeting"
 msgstr ""
 
-#: upgrade-to-pro.php:197
+#: upgrade-to-pro.php:216
 msgid "Set triggers"
 msgstr ""
 
-#: upgrade-to-pro.php:198
+#: upgrade-to-pro.php:217
 msgid ""
 "Set your widget to appear after a specific time delay or when users scroll "
 "to a certain percentage of the page, helping you capture attention at the "
 "perfect moment"
 msgstr ""
 
-#: upgrade-to-pro.php:201
+#: upgrade-to-pro.php:220
 msgid "Traffic source targeting"
 msgstr ""
 
-#: upgrade-to-pro.php:205
+#: upgrade-to-pro.php:224
 msgid "Set widget visibility days & hours"
 msgstr ""
 
-#: upgrade-to-pro.php:210
+#: upgrade-to-pro.php:229
 msgid "Track which channels are getting the most clicks with GA events"
 msgstr ""
 
-#: upgrade-to-pro.php:213
+#: upgrade-to-pro.php:232
 msgid "Custom CSS style"
 msgstr ""
 
-#: upgrade-to-pro.php:214
+#: upgrade-to-pro.php:233
 msgid "Add CSS of your own to your form and social tabs"
 msgstr ""
 
-#: upgrade-to-pro.php:279 upgrade-to-pro.php:365
+#: upgrade-to-pro.php:298 upgrade-to-pro.php:384
 msgid "Buy now"
 msgstr ""
 
-#: upgrade-to-pro.php:397
+#: upgrade-to-pro.php:416
 msgid "30 days money back guaranteed"
 msgstr ""
 
-#: upgrade-to-pro.php:401
+#: upgrade-to-pro.php:420
 msgid "The plugin will always keep working even if you don't renew your license"
 msgstr ""
 
-#: upgrade-to-pro.php:499
+#: upgrade-to-pro.php:518
 msgid "TRUSTED BY LEADING COMPANIES WORLDWIDE"
 msgstr ""
 
-#: upgrade-to-pro.php:505
+#: upgrade-to-pro.php:524
 msgid "Frequently Asked Questions"
 msgstr ""
 
@@ -2681,7 +2768,7 @@ msgid ""
 "messages, videos, social widgets ..."
 msgstr ""
 
-#: admin/chatway-plugin.php:429 recommended-plugins.php:462
+#: admin/chatway-plugin.php:430 recommended-plugins.php:463
 #. translators: %s: Number of millions.
 msgctxt "Active plugin installations"
 msgid "%s+ Million"
